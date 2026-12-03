@@ -1,0 +1,30 @@
+{
+  "name": "inspration",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --hot index.ts",
+    "build": "bun build ./src/index.html --outdir=dist --target=browser --minify && cp -R public/. dist/",
+    "start": "NODE_ENV=production bun index.ts",
+    "typecheck": "bun check",
+    "capture": "bun scripts/capture-reference.ts"
+  },
+  "dependencies": {
+    "@radui/ui": "^1.2.1",
+    "chrome-remote-interface": "^0.34.0",
+    "i18next": "^27.2.10",
+    "ipaddr.js": "^2.5.0",
+    "lucide-react": "^1.84.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-i18next": "^18.0.3"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/chrome-remote-interface": "^0.34.1",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}

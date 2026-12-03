@@ -1,0 +1,2160 @@
+[
+  {
+    "name": "UI UX Pro Max",
+    "summary": {
+      "en_US": "UI UX Pro Max is a GitHub repository for an AI agent skill that helps build interfaces across platforms. Its README describes a design system generator that recommends styles, colors, and typography based on project requirements.",
+      "zh_TW": "UI UX Pro Max 是一個收錄 AI 代理技能的 GitHub 儲存庫，可協助打造跨平台介面。README 介紹了設計系統產生器，可依專案需求推薦風格、配色與字體搭配。"
+    },
+    "categories": [
+      "ux-design",
+      "creative-tools"
+    ],
+    "tags": [
+      "ai-agent-skills",
+      "github-repository",
+      "ui-ux",
+      "design-systems",
+      "ai-design-tools"
+    ],
+    "observations": {
+      "en_US": [
+        "The repository hosts the skill source code, CLI, documentation, and gallery files.",
+        "The README describes a design system output that combines layout patterns, visual styles, colors, typography, and effects.",
+        "The screenshot shows the repository’s Code tab, with a file list and recent commit details on the left and an About sidebar with topic chips and a license link on the right."
+      ],
+      "zh_TW": [
+        "儲存庫存放技能原始碼、命令列工具、文件及展示圖庫檔案。",
+        "README 說明設計系統的輸出會結合版面模式、視覺風格、配色、字體搭配與效果。",
+        "截圖顯示儲存庫的 Code 分頁，左側是檔案清單與近期提交資訊，右側的 About 欄則放有主題標籤和授權連結。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "GitHub lists the project under the MIT License. The license terms for individual fonts or assets referenced by the skill were not reviewed."
+      ],
+      "zh_TW": [
+        "GitHub 將專案標示為採用 MIT 授權。技能所引用的個別字型或素材，其授權條款尚未審閱。"
+      ]
+    },
+    "evidence": [
+      "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks.",
+      "Pattern + Style + Colors + Typography + Effects",
+      "Design System Generation: Instantly generate tailored UI rules, patterns, and logic via CLI.",
+      "This project is licensed under the MIT License."
+    ],
+    "id": "github-com-nextlevelbuilder-ui-ux-pro-max-skill-845dff761b-6f6ee23c",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "capturedAt": "2026-12-03T07:55:38.760Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/github-com-nextlevelbuilder-ui-ux-pro-max-skill-845dff761b-6f6ee23c.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "gpt-6.2-sol",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "Casper's Sidekick — 免費音效庫",
+    "summary": {
+      "en_US": "Find sound effects for videos, games, and interfaces. Browse by category, preview sounds, and download MP3s without signing up.",
+      "zh_TW": "為影片、遊戲與介面尋找音效。依分類瀏覽、直接試聽，免註冊下載 MP3。"
+    },
+    "categories": [
+      "assets",
+      "websites"
+    ],
+    "tags": [
+      "sound-effects",
+      "audio",
+      "mp3",
+      "free-assets"
+    ],
+    "observations": {
+      "en_US": [
+        "Search by sound keyword or browse categories including nature, ambience, games, animals, alerts, and interface sounds.",
+        "The page describes individual previews, MP3 downloads, and shareable links for each sound.",
+        "The page states files are stereo MP3 at 320 kbps. Playback and downloads have not been tested."
+      ],
+      "zh_TW": [
+        "可依聲音關鍵字搜尋，或瀏覽大自然、環境、遊戲、動物、警報及介面音效等分類。",
+        "頁面說明每個音效都有試聽、MP3 下載及可分享的連結。",
+        "頁面表示檔案為 320 kbps 立體聲 MP3；尚未實際測試播放與下載。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "A real Chrome screenshot and rendered page content were captured at 1440 × 1000. The original summary was based on an earlier HTTP text capture; playback and downloads have not been tested.",
+        "The page claims free and commercial use, but the linked full licensing terms have not been reviewed. Its footer also references Stability AI and the Stability AI Community License.",
+        "GPT-6-Luna returned a summary, but the runner marked the task failed because the researcher profile requested unavailable tools. The supervising agent checked the returned text against the capture and edited this provisional summary."
+      ],
+      "zh_TW": [
+        "已使用 Chrome 擷取 1440 × 1000 實際截圖與渲染後內容。原始摘要依據較早的 HTTP 文字擷取；尚未測試播放與下載。",
+        "頁面宣稱可免費及商業使用，但尚未查閱連結的完整授權條款。頁尾也提及 Stability AI 與 Stability AI Community License。",
+        "GPT-6-Luna 已回傳摘要，但 researcher 設定要求不存在的工具，執行器因此標記失敗。主代理已核對擷取文字，並編輯這份暫存摘要。"
+      ]
+    },
+    "evidence": [
+      "113,989 個 MP3 音效，直接試聽、下載，不用註冊，全部可以自由使用。",
+      "每一列按播放就能馬上試聽，再按 MP3 按鈕下載檔案。每個音效也都有自己的連結，可以直接傳給別人。",
+      "每個音效都是 320 kbps 的立體聲 MP3，瀏覽器、手機和剪輯軟體都能播。檔名是音效的 ID，例如 animal-dog-bark-large.mp3，之後要找也很方便。"
+    ],
+    "id": "casper-sound-effects",
+    "url": "https://www.casper.tw/sound-effects/zh-tw/",
+    "capturedAt": "2026-11-30T11:43:59Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/casper-sound-effects.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "reviewed-partial"
+  },
+  {
+    "name": "perfolios.",
+    "summary": {
+      "en_US": "A hand-picked directory of portfolios and personal websites. Search designers, developers, and studios, or browse by style for your next website's inspiration.",
+      "zh_TW": "精選作品集與個人網站目錄。搜尋設計師、開發者與工作室，或依風格瀏覽，為下一個網站尋找靈感。"
+    },
+    "categories": [
+      "websites",
+      "ux-design"
+    ],
+    "tags": [
+      "portfolio-inspiration",
+      "personal-sites",
+      "web-design",
+      "design-directory"
+    ],
+    "observations": {
+      "en_US": [
+        "Style filters include Minimal, Thoughtful, Playful, Creative, and Showcase. Listing-type filters include Personal, Studios, Devs, and Tools.",
+        "A sparse, centered layout places a fan of portfolio previews above the introduction and directory controls.",
+        "The screenshot shows light/dark appearance controls, search, and list/grid view controls."
+      ],
+      "zh_TW": [
+        "風格篩選包括 Minimal、Thoughtful、Playful、Creative、Showcase；類型篩選包括 Personal、Studios、Devs、Tools。",
+        "簡潔的置中版面，在介紹與目錄控制項上方展示扇形展開的作品集預覽圖。",
+        "截圖中可見淺色／深色外觀控制、搜尋欄，以及清單／格狀檢視控制項。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The page reports 353 portfolios and counting; the total was not independently verified.",
+        "The submitted HTTP URL resolves to HTTPS. The page title identifies the site as perfolios.; its animated initial letter is absent from the extracted body text.",
+        "Linked portfolio sites, filter behavior, availability, and licensing have not been independently tested or reviewed."
+      ],
+      "zh_TW": [
+        "頁面自述收錄 353 個作品集且持續增加；此數量未經獨立查證。",
+        "提供的 HTTP 網址會轉至 HTTPS。頁面標題將網站命名為 perfolios.；內文擷取未包含動畫中的首字母。",
+        "尚未獨立測試或確認連結的作品集網站、篩選行為、可用性與授權。"
+      ]
+    },
+    "evidence": [
+      "a hand-picked directory of the most beautiful personal sites on the internet.",
+      "353 portfolios and counting.",
+      "Search portfolios",
+      "Minimal",
+      "Thoughtful",
+      "Personal",
+      "Studios",
+      "Devs",
+      "Tools"
+    ],
+    "id": "directoryyy",
+    "url": "https://directoryyy.com/",
+    "capturedAt": "2026-11-30T12:19:16.066Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/directoryyy.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "Talmo — Studio Planner React App Template",
+    "summary": {
+      "en_US": "Talmo is a React app template for architecture, interiors, and other small studios to schedule people, track projects, and organize drawings. It includes a weekly planner, calendar, task board, project and team views, reports, sample data, and a ready-to-run setup.",
+      "zh_TW": "Talmo 是為建築、室內設計及其他小型工作室打造的 React 應用程式範本，可安排人員工作時段、追蹤專案並整理圖面。內容包含每週行程規劃、月曆、任務看板、專案與團隊檢視、報表、範例資料及可直接啟動的開發環境。"
+    },
+    "categories": [
+      "websites",
+      "ui-frameworks",
+      "ux-design"
+    ],
+    "tags": [
+      "react-template",
+      "studio-planner",
+      "project-management",
+      "scheduling",
+      "dashboard"
+    ],
+    "observations": {
+      "en_US": [
+        "The page sells a React app template for studios to plan people's schedules, track projects, and keep drawings in one place.",
+        "The planner is described as supporting linked sessions: moving one can move following sessions, with an Undo option.",
+        "The listed app includes a weekly planner, agenda, monthly calendar, task board, project views, team workload, capacity grid, reports, and file management.",
+        "The screenshot's product preview shows a light schedule area beside a dark Next up panel, with dashboard cards above and project content below.",
+        "The page lists React, CSS, GSAP, and Vitest; it says the package has 42 main files and is 128 KB gzipped.",
+        "The page describes sample data for one working week and a ready development setup using npm install and npm run dev."
+      ],
+      "zh_TW": [
+        "頁面販售供工作室使用的 React 應用程式範本，可安排人員行程、追蹤專案並集中管理圖面。",
+        "頁面說明行程支援連動工作時段：移動一個時段時，後續時段也可跟著移動，並提供復原選項。",
+        "列出的應用程式功能包括每週規劃、議程、月曆、任務看板、專案檢視、團隊工作量、容量表、報表及檔案管理。",
+        "截圖中的產品預覽以淺色行程區搭配深色 Next up 面板，上方有儀表板資訊卡，下方可見專案內容。",
+        "頁面列出的技術包含 React、CSS、GSAP 與 Vitest；並稱套件有 42 個主要檔案、gzip 後 128 KB。",
+        "頁面表示範本附有一週的範例資料，以及可用 npm install 和 npm run dev 啟動的開發環境。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The page lists a sale price of $97.50 and a regular price of $130; prices and sale terms are publisher-provided and may change.",
+        "The seller describes unlimited personal and client projects, but the full license terms have not been reviewed.",
+        "The product preview and described interactions are shown or stated by the listing; the app itself and its features have not been independently tested."
+      ],
+      "zh_TW": [
+        "頁面列出的特價為 $97.50、原價為 $130；價格與促銷條件由賣家提供，可能變動。",
+        "賣家表示可用於不限數量的個人與客戶專案，但尚未查閱完整授權條款。",
+        "產品預覽與互動功能依據商品頁展示或描述；尚未獨立測試應用程式本身及其功能。"
+      ]
+    },
+    "evidence": [
+      "Talmo",
+      "A studio planner where moving one session moves what follows",
+      "A complete app for an architecture or interiors studio to plan its people's days, track its projects and keep its drawings in one place, with a light and a dark theme, and it comes with sample data for one working week.",
+      "React and Vite · npm install and it runs",
+      "a task board you drag between To start, Drawing, For review and Signed off, or a sortable list"
+    ],
+    "id": "reference-8570c299-691e-43a1-bcbd-ce7246c5e706",
+    "url": "https://codeandchill.store/templates/talmo",
+    "capturedAt": "2026-11-30T12:49:47.966Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-8570c299-691e-43a1-bcbd-ce7246c5e706-8ff8cf93.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "Scrolltide — Cinematic website prompts & templates",
+    "summary": {
+      "en_US": "Scrolltide is a curated library of prompts and templates for creating motion-rich websites with AI tools. It organizes templates, components, shaders, sections, and UI screens into browsable collections.",
+      "zh_TW": "Scrolltide 是精選的網站提示詞與範本庫，供使用者搭配 AI 工具製作富有動態效果的網站。內容分為範本、元件、著色器、版面區塊與 UI 畫面等可瀏覽的分類。"
+    },
+    "categories": [
+      "websites",
+      "ux-design",
+      "assets"
+    ],
+    "tags": [
+      "web-design",
+      "design-inspiration",
+      "website-templates",
+      "ai-prompts",
+      "scroll-animation",
+      "webgl"
+    ],
+    "observations": {
+      "en_US": [
+        "The site presents a curated library of prompts and templates for scroll-driven websites, intended for use with AI tools.",
+        "The captured text lists 166 templates, 132 components, 172 shaders, 28 sections, and 14 UI screens; these are publisher-stated counts.",
+        "Collections are grouped with category labels and preview cards, including examples of hero sections, 3D websites, buttons, backgrounds, and dashboards.",
+        "The homepage hero uses oversized white type with a cyan-to-blue accent over a dark, grainy gradient background that shifts from warm orange on the left to blue on the right.",
+        "The navigation links to Library, Components, Shaders, Sections, UI, MCP, eBook, Pricing, FAQ, and Contact.",
+        "The page describes a workflow of choosing a prompt, pasting it into an AI tool, and launching the resulting site; it names Claude, Cursor, and v0."
+      ],
+      "zh_TW": [
+        "網站提供精選的提示詞與範本庫，主打以 AI 工具製作捲動驅動的網站。",
+        "擷取文字列出 166 個範本、132 個元件、172 個著色器、28 個版面區塊及 14 個 UI 畫面；這些數量由網站提供。",
+        "各收藏集以分類標籤和預覽卡片呈現，例子包括主視覺區塊、3D 網站、按鈕、背景與儀表板。",
+        "首頁主視覺以大型白色字體搭配青藍漸層強調字，背景是帶顆粒感的深色漸層，左側偏暖橘、右側偏藍。",
+        "導覽列連結至 Library、Components、Shaders、Sections、UI、MCP、eBook、Pricing、FAQ 與 Contact。",
+        "頁面描述的流程是挑選提示詞、貼入 AI 工具，再發布網站；列出的工具包括 Claude、Cursor 和 v0。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The site advertises lifetime access for a one-time $299 payment; pricing and access terms are publisher-provided and may change.",
+        "The page claims personal and client use, but the applicable license terms have not been reviewed.",
+        "Collection counts and claims about prompt quality or generated output are publisher-provided; prompts, templates, and interactions were not independently tested."
+      ],
+      "zh_TW": [
+        "網站宣傳一次支付 $299 即可取得終身使用權；價格與使用條款由網站提供，可能變動。",
+        "頁面宣稱可供個人及客戶專案使用，但尚未查閱適用的完整授權條款。",
+        "收藏集數量及提示詞品質或生成成果的說法皆由網站提供；尚未獨立測試提示詞、範本與互動功能。"
+      ]
+    },
+    "evidence": [
+      "A curated library of scroll-driven templates and prompts. Copy one, paste it into your AI, and launch a site that doesn't look AI-made.",
+      "166 TEMPLATES IN THE LIBRARY",
+      "132 COMPONENTS IN THE LIBRARY",
+      "172 SHADERS IN THE LIBRARY",
+      "28 SECTIONS IN THE LIBRARY",
+      "14 UI SCREENS IN THE LIBRARY",
+      "Every prompt is engineered for Claude, Cursor and v0 — structured, specific, and free of AI tells."
+    ],
+    "id": "reference-81088993-040f-491c-b82d-3025feab597f",
+    "url": "https://www.scrolltide.co/",
+    "capturedAt": "2026-11-30T12:58:24.374Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-81088993-040f-491c-b82d-3025feab597f-6bd499d2.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "SunUI Blocks",
+    "summary": {
+      "en_US": "SunUI Blocks is a catalog of interactive website UI blocks, with searchable and filterable examples spanning product pages, landing pages, app interfaces, and motion effects. Browse visual previews to find patterns to try or adapt.",
+      "zh_TW": "SunUI Blocks 是互動式網站 UI 區塊目錄，提供可搜尋與篩選的範例，涵蓋產品頁、登陸頁、應用程式介面及動態效果。可瀏覽視覺預覽，尋找可試用或改編的設計模式。"
+    },
+    "categories": [
+      "websites",
+      "ux-design",
+      "ui-frameworks"
+    ],
+    "tags": [
+      "ui-blocks",
+      "web-design",
+      "interactive-design",
+      "motion-design",
+      "design-inspiration"
+    ],
+    "observations": {
+      "en_US": [
+        "The page describes a catalog of 244 blocks and offers search, page-start, series, and interaction filters, plus All, Free, Pro, and Saved views.",
+        "The visible catalog includes examples such as Depth Hero, Day Night Hero, Compare Slider, Orbit Gallery, Glass Lens Hero, and 3D Book.",
+        "The series and interaction options include Core, Product UI, Story, Showcase, Motion, Anime, and Aura; Press, Hover, Drag, Type, Loading, Scroll, and Section.",
+        "The screenshot uses a dark interface with a three-column grid of large visual previews, small block names, and bookmark controls.",
+        "Preview images show varied patterns, including product imagery, a night landscape hero, a before-and-after slider, floating product cards, and a book spread."
+      ],
+      "zh_TW": [
+        "頁面介紹包含 244 個區塊的目錄，提供搜尋、起始頁面、系列及互動方式篩選，並可切換 All、Free、Pro 與 Saved 檢視。",
+        "畫面可見 Depth Hero、Day Night Hero、Compare Slider、Orbit Gallery、Glass Lens Hero 與 3D Book 等範例。",
+        "系列選項包括 Core、Product UI、Story、Showcase、Motion、Anime、Aura；互動方式包括 Press、Hover、Drag、Type、Loading、Scroll 與 Section。",
+        "截圖採深色介面，以三欄大型視覺預覽網格呈現，卡片下方有區塊名稱與書籤控制項。",
+        "預覽呈現多種設計模式，包括產品影像、夜景主視覺、前後比較滑桿、環繞展示的產品卡片及書籍跨頁。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The page states that there are 244 blocks; this count is publisher-provided.",
+        "The page advertises a $79 one-time Pro offer with lifetime updates and limited founding seats; pricing and terms may change.",
+        "The catalog describes cards as openable to try, but card interactions and the blocks themselves have not been tested.",
+        "The applicable license terms for using or adapting individual blocks have not been reviewed."
+      ],
+      "zh_TW": [
+        "頁面顯示共有 244 個區塊；此數量由網站提供。",
+        "頁面宣傳 Pro 一次付費 $79、附終身更新及名額限制的創始方案；價格與條款可能變動。",
+        "目錄說明可開啟卡片進行試用，但尚未測試卡片互動或區塊本身。",
+        "尚未查閱使用或改編個別區塊所適用的授權條款。"
+      ]
+    },
+    "evidence": [
+      "Browse every block.",
+      "Search by what it does, filter by series or interaction, and open any card to try it.",
+      "244 blocks",
+      "Filter by series",
+      "Filter by interaction",
+      "Day Night Hero",
+      "Compare Slider",
+      "Orbit Gallery"
+    ],
+    "id": "reference-e566c060-4439-4173-b567-24bf6fbab4c7",
+    "url": "https://sunui.synvize.com/blocks",
+    "capturedAt": "2026-11-30T13:06:17.568Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-e566c060-4439-4173-b567-24bf6fbab4c7-a4199c47.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "VividSites — Cinematic Website Prompts and Templates",
+    "summary": {
+      "en_US": "VividSites is a library of cinematic website templates and copyable prompts for Claude Code and Cursor, including 3D, Three.js, and scroll-film designs. Browse templates by industry, theme, and type for inspiration or an AI coding workflow.",
+      "zh_TW": "VividSites 提供電影感網站範本與可複製提示詞，供 Claude Code 和 Cursor 使用，涵蓋 3D、Three.js 與捲動敘事設計。可依產業、主題與類型瀏覽範本，尋找靈感或用於 AI 程式開發流程。"
+    },
+    "categories": [
+      "websites",
+      "ux-design",
+      "assets"
+    ],
+    "tags": [
+      "web-design",
+      "design-inspiration",
+      "website-templates",
+      "ai-prompts",
+      "scroll-animation",
+      "webgl"
+    ],
+    "observations": {
+      "en_US": [
+        "The homepage presents a library of cinematic website templates and prompts intended for use with Claude Code or Cursor.",
+        "The page describes a workflow of picking a template, copying its prompt, and pasting it into an AI coder.",
+        "The catalog offers search and filters for industry, theme, availability, and featured or new items.",
+        "Visible collection counts include 341 templates, 214 landing pages, 19 hero sections, 71 3D sections, and 29 backgrounds; these are publisher-stated.",
+        "The screenshot shows a dark interface with a large rounded hero panel, oversized white and muted type, and a blurred multicolor gradient background.",
+        "Catalog cards show template names and categories, with Preview and Remix labels; those actions have not been tested."
+      ],
+      "zh_TW": [
+        "首頁介紹電影感網站範本與提示詞庫，供 Claude Code 或 Cursor 使用。",
+        "頁面描述的流程是挑選範本、複製提示詞，再貼入 AI 程式工具。",
+        "目錄提供搜尋，以及依產業、主題、可用類型和 Featured 或 New 項目篩選的控制項。",
+        "可見的分類數量包括 341 個範本、214 個登陸頁、19 個主視覺區塊、71 個 3D 區塊及 29 個背景；數字由網站提供。",
+        "截圖採深色介面，搭配大型圓角主視覺面板、超大白色與灰色字體，以及模糊的多色漸層背景。",
+        "目錄卡片顯示範本名稱與類別，並標示 Preview 和 Remix；尚未測試這些操作。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The page advertises a limited-time discount and a $49 lifetime price; pricing and promotional terms are publisher-provided and may change.",
+        "Template counts and claims about new additions are publisher-provided.",
+        "The applicable license terms for individual templates and linked resources have not been reviewed.",
+        "The screenshot includes an optional analytics consent notice; the page describes masked recordings of public-page interactions when enabled."
+      ],
+      "zh_TW": [
+        "頁面宣傳限時折扣及 $49 終身方案；價格與促銷條件由網站提供，可能變動。",
+        "範本數量與持續新增內容的說法均由網站提供。",
+        "尚未查閱個別範本及連結資源適用的授權條款。",
+        "截圖包含選擇性分析功能的同意提示；頁面說明啟用後會錄製公開頁面的互動，並遮蔽部分內容。"
+      ]
+    },
+    "evidence": [
+      "Cinematic website prompts for Claude Code and Cursor. Copy-paste 3D, Three.js and scroll-film templates — 341 in the library. See plans.",
+      "Cinematic websites. Copy the prompt.",
+      "Copy-paste prompts for Claude Code or Cursor. 3D, Three.js and scroll‑film templates — browse the library, or see pricing.",
+      "Pick a template",
+      "Copy its prompt",
+      "Paste it into your AI coder",
+      "Search 505 items",
+      "341 templates",
+      "Help improve VividSites with optional analytics of template views, clicks, copies and remix completions and, when enabled, masked recordings of public-page interactions."
+    ],
+    "id": "reference-51e9cf5d-f26b-40cf-b713-4683bf8ab6d1",
+    "url": "https://www.vividsites.app/",
+    "capturedAt": "2026-11-30T13:14:27.509Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-51e9cf5d-f26b-40cf-b713-4683bf8ab6d1-3074403e.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "Scrolltide AI Studio — Claude skill for scroll-driven websites",
+    "summary": {
+      "en_US": "Scrolltide AI Studio is a Claude skill for building scroll-driven websites, using working patterns and nine complete source builds as starting points. It also provides checkpoint screenshots for reviewing pages on desktop and phone, and can produce prompts for other AI builders.",
+      "zh_TW": "Scrolltide AI Studio 是用於製作捲動驅動網站的 Claude 技能，提供可運作的設計模式及九個完整原始碼範例作為起點。它也提供桌機與手機的檢查點截圖，並可為其他 AI 建站工具產生提示詞。"
+    },
+    "categories": [
+      "websites",
+      "ui-frameworks",
+      "ux-design"
+    ],
+    "tags": [
+      "claude-skills",
+      "scroll-animation",
+      "scrollytelling",
+      "website-templates",
+      "ai-website-builder"
+    ],
+    "observations": {
+      "en_US": [
+        "The README describes a workflow that selects a suitable starter build, gets its source and assets running, adapts the content and style, then checks the page at five scroll positions on desktop and phone.",
+        "The repository lists nine free starter builds with varied scroll concepts, including a frame-sequence film, layered parallax, a self-drawing route, cinematic heroes, and a WebGL contact footer.",
+        "It includes working vanilla-code patterns, a house style guide, checkpoint screenshot tooling using Node and Playwright, and hand-off notes for other AI builders.",
+        "The README says the skill can write a prompt instead of code for tools including Lovable, Bolt, v0, Cursor, and Windsurf.",
+        "The screenshot shows a standard GitHub repository layout, with file listings above the README and repository details and topic chips in a right-hand sidebar."
+      ],
+      "zh_TW": [
+        "README 描述的流程會先挑選合適的起始範例、執行其原始碼與素材，再調整內容和風格，最後於桌機與手機的五個捲動位置進行檢查。",
+        "儲存庫列出九個免費起始範例，包含影格序列影片、分層視差、自行描繪的路線、電影感主視覺及 WebGL 聯絡頁尾等捲動概念。",
+        "內容包括可運作的原生程式碼模式、風格指南、使用 Node 與 Playwright 的檢查點截圖工具，以及提供給其他 AI 建站工具的交接說明。",
+        "README 表示此技能也能改為產生提示詞而非程式碼，適用工具包括 Lovable、Bolt、v0、Cursor 與 Windsurf。",
+        "截圖呈現標準 GitHub 儲存庫版面：檔案清單位於 README 上方，右側欄顯示儲存庫資訊及主題標籤。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The repository describes itself as a free Claude skill; access and terms for the broader Scrolltide library or MCP features are distinct and may require a paid plan.",
+        "The README says the skill instructions, house style, patterns, and scripts are MIT licensed, while library builds and downloaded assets are © Scrolltide and may not be redistributed as templates. Review the applicable license before reuse.",
+        "Builds, prompts, scripts, generated output, and checkpoint behavior have not been independently tested. The repository describes the checks and capabilities."
+      ],
+      "zh_TW": [
+        "儲存庫將自身描述為免費 Claude 技能；Scrolltide 完整素材庫或 MCP 功能的取得方式與條款不同，可能需要付費方案。",
+        "README 表示技能指示、風格指南、模式及腳本採 MIT 授權；素材庫範例與下載素材則屬於 Scrolltide，且不得作為範本重新散布。重用前請查閱適用授權。",
+        "尚未獨立測試範例、提示詞、腳本、生成成果或檢查點行為；相關能力與檢查方式依據儲存庫說明。"
+      ]
+    },
+    "evidence": [
+      "Scrolltide AI Studio",
+      "A free Claude skill for websites that do something when you scroll.",
+      "Nine free builds (library/): the complete source of real projects, byte-identical to the Scrolltide library.",
+      "Checkpoint screenshots (scripts/scrollshot.mjs): Node + Playwright. It flags a pinned stage that stops moving between checkpoints, so a broken scroll scene can't pass on a good first screen.",
+      "The skill's instructions, house style, patterns and scripts are MIT. The library builds and the assets they download are © Scrolltide: use them for your own and your clients' websites, but don't redistribute them as templates. Details in LICENSE."
+    ],
+    "id": "reference-4c813913-7976-467a-90e8-7d0104a353fc",
+    "url": "https://github.com/scrolltide/ai-studio-skill",
+    "capturedAt": "2026-11-30T13:07:20.547Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-4c813913-7976-467a-90e8-7d0104a353fc-4452de97.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "昭源字體 — Chiron Fonts",
+    "summary": {
+      "en_US": "昭源字體 (Chiron Fonts) offers open-source Traditional Chinese typefaces designed with modern stroke forms while balancing standard character shapes and print conventions. Its Sung, Hei, and rounded families include broad character coverage and multiple weights.",
+      "zh_TW": "昭源字體提供開源繁體中文字型，以現代筆形兼顧標準字形與印刷體慣用筆形。網站展示宋體、黑體與圓體，並介紹其廣泛字元支援及多種字重。"
+    },
+    "categories": [
+      "fonts",
+      "assets",
+      "websites"
+    ],
+    "tags": [
+      "traditional-chinese-fonts",
+      "open-source-fonts",
+      "hong-kong-typography",
+      "variable-fonts",
+      "serif-fonts",
+      "sans-serif-fonts"
+    ],
+    "observations": {
+      "en_US": [
+        "The homepage presents 昭源宋體 (Chiron Sung HK), 昭源黑體 (Chiron Hei HK), and 昭源環方 (Chiron GoRound TC), each with download and GitHub links.",
+        "The site describes the typefaces as based on Source Han fonts, with modifications aimed at modern forms and Traditional Chinese usage.",
+        "The page states that each family has at least eight weights and supports variable-font formats.",
+        "It highlights Big5 and HKSCS coverage as well as Japanese kanji, kana, and Korean Hangul support.",
+        "The page says the Sung and Hei families offer Text branches and true Italic configurations.",
+        "The screenshot uses a restrained white layout with teal accents, a large centered Chinese title, and three stacked font cards with bilingual names and outlined action buttons."
+      ],
+      "zh_TW": [
+        "首頁列出昭源宋體（Chiron Sung HK）、昭源黑體（Chiron Hei HK）與昭源環方（Chiron GoRound TC），各自附有下載與 GitHub 連結。",
+        "網站說明字體以思源字體為基礎，修改方向著重現代筆形與繁體中文使用情境。",
+        "頁面表示每款字體至少備有八種字重，並提供可變式字型格式。",
+        "頁面強調支援 Big5、HKSCS，也涵蓋日語漢字、假名與韓國諺文。",
+        "頁面表示宋體與黑體另有 Text 家族分支及真正斜體配置。",
+        "截圖呈現留白充足的白色版面與青綠點綴；置中的大型中文標題下方，排列三張含中英文名稱及線框按鈕的字體卡片。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "Character coverage, family features, and licensing are described by the publisher and have not been independently verified.",
+        "The page states that the fonts use the SIL Open Font License; the full license terms were not reviewed."
+      ],
+      "zh_TW": [
+        "字元支援、字族功能與授權資訊依據發布者說明，尚未獨立查證。",
+        "頁面表示字體採 SIL Open Font License 授權；尚未查閱完整授權條款。"
+      ]
+    },
+    "evidence": [
+      "昭源字體",
+      "現代筆形風格、平衡標準字形和印刷體慣用筆形的免費開源字體",
+      "昭源宋體",
+      "昭源黑體",
+      "昭源環方",
+      "每款字體至少備有 8 款粗幼（粗細），還提供能精確控制字形粗幼的可變式字型 (Variable Font) 格式。",
+      "採用 SIL Open Font License (OFL) 授權"
+    ],
+    "id": "reference-5842dc26-7b9d-45c0-ab9b-d90aa98b85cf",
+    "url": "https://chiron-fonts.github.io/",
+    "capturedAt": "2026-11-30T13:14:20.428Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-5842dc26-7b9d-45c0-ab9b-d90aa98b85cf-18668545.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "unfold",
+    "summary": {
+      "en_US": "unfold is an open-source journal presented as a hand-drawn pop-up book, with four rooms that offer distinct places to write. Its README explains the interactive folding mechanics, browser-local entry storage, and a Next.js and React Three Fiber implementation.",
+      "zh_TW": "unfold 是以手繪立體書呈現的開源日記，包含四個各有書寫位置的房間。README 說明了立體折頁的互動機制、儲存在瀏覽器本機的日記內容，以及以 Next.js 和 React Three Fiber 製作的方式。"
+    },
+    "categories": [
+      "websites",
+      "ui-frameworks",
+      "ux-design"
+    ],
+    "tags": [
+      "interactive-journal",
+      "pop-up-book",
+      "react-three-fiber",
+      "nextjs",
+      "hand-drawn"
+    ],
+    "observations": {
+      "en_US": [
+        "The README describes a journal built around a hand-drawn pop-up house with four rooms: bedroom, bathroom, kitchen, and balcony, each with its own writing spot.",
+        "It describes opening and closing the book, turning rooms with arrows or sideways dragging, and zooming in on room-specific writing areas.",
+        "Entries are stored in the current browser using localStorage, according to the README.",
+        "The README attributes the project to Next.js, React Three Fiber, drei, and three.js; it says the drawings are generated in code rather than supplied as image assets.",
+        "The screenshot shows GitHub's standard repository layout, with folders and files above the visible start of the README."
+      ],
+      "zh_TW": [
+        "README 將此日記描述為手繪立體屋，包含臥室、浴室、廚房與陽台四個房間，每個房間都有專屬書寫位置。",
+        "README 說明可開合書本、用方向鍵或左右拖曳切換房間，並放大檢視各房間的書寫區。",
+        "README 表示日記內容使用 localStorage 儲存在目前的瀏覽器中。",
+        "README 列出 Next.js、React Three Fiber、drei 與 three.js 等技術，並稱圖畫是在頁面載入時以程式生成，而非使用圖片素材。",
+        "截圖呈現 GitHub 標準儲存庫版面，檔案與資料夾清單位於 README 開頭上方。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The repository lists an MIT license; terms for any external dependencies have not been reviewed.",
+        "The screenshot shows the GitHub repository page rather than the running journal, so its interactive behavior has not been independently tested.",
+        "The README describes a wedding-invitation variant on a separate branch; that branch was not reviewed."
+      ],
+      "zh_TW": [
+        "儲存庫列有 MIT 授權；尚未查閱外部相依套件的授權條款。",
+        "截圖呈現 GitHub 儲存庫頁面，而非實際執行中的日記，因此尚未獨立測試其互動功能。",
+        "README 提到另一個分支有婚禮邀請函版本；該分支未經查閱。"
+      ]
+    },
+    "evidence": [
+      "A journal you keep inside a hand-drawn pop-up book.",
+      "Open the cover and the rooms of a little house fold out one at a time: bedroom, bathroom, kitchen, balcony.",
+      "Entries are saved in this browser only (localStorage, unfold.entries.v1).",
+      "Next.js (App Router), React Three Fiber, drei and three.js.",
+      "There are no image assets: every drawing is generated in code when the page loads.",
+      "MIT license"
+    ],
+    "id": "reference-31086307-a330-440c-ac64-0b758a5f788e",
+    "url": "https://github.com/Dksie09/unfold",
+    "capturedAt": "2026-11-30T13:14:24.268Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-31086307-a330-440c-ac64-0b758a5f788e-815d0e0b.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "UI Moments · Interactive UI Gallery",
+    "summary": {
+      "en_US": "UI Moments is an open-source gallery of interactive UI examples and motion, organized by interaction type and component. Browse visual previews for ideas such as switches, buttons, progress indicators, and pointer effects.",
+      "zh_TW": "UI Moments 是開源的互動式 UI 與動態效果範例集，依互動類型和元件分類。可瀏覽開關、按鈕、進度指示器與游標效果等視覺範例，尋找設計靈感。"
+    },
+    "categories": [
+      "websites",
+      "ux-design"
+    ],
+    "tags": [
+      "ui-inspiration",
+      "interactive-ui",
+      "micro-interactions",
+      "motion-design",
+      "open-source"
+    ],
+    "observations": {
+      "en_US": [
+        "The gallery presents UI examples grouped into All, Tap, Drag, Type, Color, Loading, and Other categories.",
+        "Visible examples include switches, buttons, progress indicators, menus, tabs, and pointer effects.",
+        "The page provides search, a Pause motion control, and Favorites.",
+        "The screenshot uses a dark theme, with a large gallery heading above a dense grid of rounded preview cards."
+      ],
+      "zh_TW": [
+        "範例依 All、Tap、Drag、Type、Color、Loading 和 Other 分類。",
+        "可見的範例包括開關、按鈕、進度指示器、選單、分頁與游標效果。",
+        "頁面提供搜尋、Pause motion 控制項及 Favorites。",
+        "截圖採深色主題，大型標題下方排列密集的圓角預覽卡片。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The page describes the gallery as open source and states that project code is MIT-licensed; third-party work retains its original license. Individual third-party licenses have not been reviewed.",
+        "The page states that it has 325 live UI examples; this publisher-provided count was not independently verified. Interactions were not tested."
+      ],
+      "zh_TW": [
+        "頁面稱此範例集為開源，並表示專案程式碼採 MIT 授權；第三方作品保留原有授權。尚未查閱各個第三方作品的授權。",
+        "頁面自述有 325 個即時 UI 範例；此數量由網站提供，未經獨立查證。尚未測試互動功能。"
+      ]
+    },
+    "evidence": [
+      "UI Moments · Interactive UI Gallery",
+      "Explore 325 live UI examples.",
+      "All144",
+      "Tap91",
+      "Loading21",
+      "An open-source gallery of UI interactions and motion.",
+      "Project code MIT"
+    ],
+    "id": "reference-3f9e91a9-3d85-4f24-934d-e7293d86e834",
+    "url": "https://guanmo-ai.github.io/ui-moments/",
+    "capturedAt": "2026-11-30T13:14:17.535Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-3f9e91a9-3d85-4f24-934d-e7293d86e834-7c6ba68a.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "Refero — UI/UX Design Inspiration for Your Next Project",
+    "summary": {
+      "en_US": "Refero is a directory of real web and iOS product screens, flows, and design patterns for design research and inspiration. It also presents a research mode that returns analysis, references, and reasoning for a described task.",
+      "zh_TW": "Refero 收錄真實的網頁與 iOS 產品畫面、流程及設計模式，供設計研究與尋找靈感。網站也提供研究模式，可依描述的任務回傳分析、參考資料與推理。"
+    },
+    "categories": [
+      "websites",
+      "ux-design"
+    ],
+    "tags": [
+      "design-inspiration",
+      "ui-ux",
+      "design-research",
+      "web-design",
+      "ios-design",
+      "design-directory"
+    ],
+    "observations": {
+      "en_US": [
+        "The site presents a library of real product screens, flows, and styles for web and iOS.",
+        "Visible browsing categories include Popular, Inspiration, Onboarding, and Workflows, with examples such as paywalls, booking, email verification, and login flows.",
+        "The left navigation includes Web apps, iOS apps, and Styles.",
+        "A central research prompt invites users to describe a task or ask a question and offers research-mode and platform/style options.",
+        "The screenshot uses a spacious white layout with a centered serif headline, compact category links, and a left-side navigation rail.",
+        "A dark Black Friday promotional panel overlays the lower-left corner and advertises 40% off Refero Pro."
+      ],
+      "zh_TW": [
+        "網站介紹一個收錄真實網頁與 iOS 產品畫面、流程及風格的資料庫。",
+        "畫面可見 Popular、Inspiration、Onboarding 和 Workflows 分類，範例包括付費方案頁、預約、電子郵件驗證與登入流程。",
+        "左側導覽列包含 Web apps、iOS apps 和 Styles。",
+        "中央研究提示框邀請使用者描述任務或提出問題，並提供研究模式及平台／風格選項。",
+        "截圖採寬敞的白色版面，搭配置中的襯線字體大標題、精簡的分類連結與左側導覽列。",
+        "左下方覆蓋一張深色 Black Friday 促銷面板，宣傳 Refero Pro 折扣 40%。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The screenshot shows a Black Friday offer; price and promotional terms may change.",
+        "The page’s claims about the collection and research mode are publisher-provided; research results and interactive features have not been tested.",
+        "Terms for using or reusing referenced product designs have not been reviewed."
+      ],
+      "zh_TW": [
+        "截圖顯示 Black Friday 優惠；價格與促銷條件可能變動。",
+        "資料庫規模與研究模式的說明來自網站；尚未測試研究結果或互動功能。",
+        "尚未查閱參考產品設計的使用或再利用條款。"
+      ]
+    },
+    "evidence": [
+      "The largest collection of UI/UX references and design inspiration for web and iOS. Explore tens of thousands of screenshots with advanced search capabilities",
+      "Real product screens, flows, and patterns to help designers, builders and AI make better design decisions.",
+      "Describe your task, get analysis, references, and reasoning back.",
+      "Paywalls with plan selection",
+      "Calendar booking",
+      "40% off Refero Pro."
+    ],
+    "id": "reference-f1ddef98-b151-45aa-8ded-f05b098ef2d7",
+    "url": "https://refero.design/",
+    "capturedAt": "2026-11-30T13:14:45.852Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-f1ddef98-b151-45aa-8ded-f05b098ef2d7-4e7f228d.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "HorizonX — UI Kits, Textures, Shaders & Mockups",
+    "summary": {
+      "en_US": "HorizonX is a subscription library of UI kits, components, Figma files, templates, and creative assets for digital projects. Browse visual examples of code and design resources, including textures, shaders, mockups, and interactive components.",
+      "zh_TW": "HorizonX 是提供 UI 套件、元件、Figma 檔案、範本與創意素材的訂閱式資源庫。可瀏覽程式與設計資源的視覺範例，內容包括紋理、著色器、模型展示圖及互動元件。"
+    },
+    "categories": [
+      "assets",
+      "websites",
+      "ui-frameworks",
+      "ux-design"
+    ],
+    "tags": [
+      "ui-kits",
+      "web-design",
+      "figma",
+      "shaders",
+      "mockups",
+      "interactive-components"
+    ],
+    "observations": {
+      "en_US": [
+        "The page describes a library of UI kits, components, and Figma files for real projects, with a broader navigation listing textures, shaders, mockups, icons, sounds, 3D models, and cursors.",
+        "The homepage presents selected library items and interactive components, with visible names such as Sakura Ronin Cinematic Hero, Lotus Perfume, Plasma Orb, and Tunnel Fold Slider.",
+        "The screenshot shows a centered, bold black hero headline above a curved carousel of tilted design previews on a white background.",
+        "The header includes navigation for Explore, Tools, Pricing, Resources, MCP, and Figma; a promotional banner appears at the top.",
+        "The page lists a subscription at $24.99 per month and invites visitors to explore the library."
+      ],
+      "zh_TW": [
+        "頁面介紹可供實際專案使用的 UI 套件、元件與 Figma 檔案；更完整的導覽分類還列有紋理、著色器、模型展示圖、圖示、音效、3D 模型與游標。",
+        "首頁展示精選素材與互動元件，可見名稱包括 Sakura Ronin Cinematic Hero、Lotus Perfume、Plasma Orb 和 Tunnel Fold Slider。",
+        "截圖中的白色頁面以置中的粗黑主標題搭配弧形排列、略微傾斜的設計預覽卡片。",
+        "頁首導覽包含 Explore、Tools、Pricing、Resources、MCP 與 Figma；最上方另有促銷橫幅。",
+        "頁面列出每月 $24.99 的訂閱方案，並提供探索資源庫的入口。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The $24.99 monthly subscription and promotional discount are publisher-provided and may change.",
+        "The page describes a premium library, but individual resource access, available downloads, and the applicable licensing terms have not been independently reviewed.",
+        "The screenshot shows the homepage and cookie consent notice; library browsing, component configuration, and downloads have not been tested."
+      ],
+      "zh_TW": [
+        "每月 $24.99 的訂閱價格及促銷折扣均由網站提供，可能變動。",
+        "頁面將資源庫描述為付費服務，但尚未獨立查閱個別資源的取得方式、可下載內容及適用授權條款。",
+        "截圖呈現首頁與 Cookie 同意提示；尚未測試資源庫瀏覽、元件設定或下載功能。"
+      ]
+    },
+    "evidence": [
+      "The premium UI & code library\nfor the vibecoding era.",
+      "Browse a library of UI kits, components and Figma files for real projects. Download what you need, then make it yours.",
+      "Subscribe · $24.99/mo",
+      "A selection of templates and assets from the HorizonX library.",
+      "Interactive components you can configure in the browser and export as code.",
+      "New templates, textures, shaders, tools and mockups as they ship. No filler, just what’s new."
+    ],
+    "id": "reference-90f683e8-63ad-4231-bcea-129c81f05405",
+    "url": "https://horizonx.so/",
+    "capturedAt": "2026-11-30T13:14:42.393Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-90f683e8-63ad-4231-bcea-129c81f05405-4676f03c.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "Recent — Design Inspiration",
+    "summary": {
+      "en_US": "Recent is a curated directory of design inspiration, websites, and tools, presented as a browsable feed of visual projects across categories such as interface, branding, motion, and print. It also includes design job listings, making it useful for visual research and discovering creative work.",
+      "zh_TW": "Recent 是精選的設計靈感、網站與工具目錄，以可瀏覽的視覺作品動態牆呈現，涵蓋介面、品牌、動態及印刷等類別。網站也刊登設計職缺，適合用於視覺研究與探索創意作品。"
+    },
+    "categories": [
+      "websites",
+      "ux-design"
+    ],
+    "tags": [
+      "design-inspiration",
+      "design-directory",
+      "web-design",
+      "interface-design",
+      "creative-portfolio"
+    ],
+    "observations": {
+      "en_US": [
+        "The site describes itself as a daily curation of design, websites, and tools.",
+        "The visible category controls include All, Web, Interface, Branding, Motion, Illustration, Posters, and Print.",
+        "The main content uses a multi-column masonry-style feed of varied project previews, including interface screens, illustrations, typography, and motion-oriented visuals.",
+        "A right-hand panel lists design jobs, including product designer, design engineer, and UI/UX designer roles.",
+        "A left sidebar links to Design, Launch Videos, Websites, OG Images, App Screenshots, App Icons, Tools, Skills, and Jobs.",
+        "The screenshot shows sponsored placements among the gallery and in the sidebar."
+      ],
+      "zh_TW": [
+        "網站將自身描述為每日精選設計、網站與工具。",
+        "可見的分類控制項包括 All、Web、Interface、Branding、Motion、Illustration、Posters 和 Print。",
+        "主要內容以多欄瀑布流呈現不同作品預覽，包括介面畫面、插畫、字體作品與動態風格視覺。",
+        "右側欄列出設計職缺，包括產品設計師、設計工程師及 UI/UX 設計師。",
+        "左側導覽連結至 Design、Launch Videos、Websites、OG Images、App Screenshots、App Icons、Tools、Skills 和 Jobs。",
+        "截圖中的作品動態牆與側欄皆可見贊助內容。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The site is a directory and inspiration feed; individual project previews link to separate resources whose details and licenses have not been reviewed.",
+        "The page calls its selection a daily curation, but the frequency and editorial criteria were not independently verified.",
+        "Category controls, gallery links, and job listings are visible in the screenshot; their interactions and current availability have not been tested."
+      ],
+      "zh_TW": [
+        "此網站是目錄與靈感動態牆；個別作品預覽連結至其他資源，其詳細資訊與授權尚未查閱。",
+        "頁面稱內容為每日精選，但更新頻率與編輯準則未經獨立查證。",
+        "截圖可見分類控制項、作品連結及職缺資訊；尚未測試其互動或確認目前是否仍可使用。"
+      ]
+    },
+    "evidence": [
+      "A daily curation of exceptional design, websites and tools.",
+      "The best design inspiration on the Internet.",
+      "Launch Videos",
+      "OG Images",
+      "App Screenshots",
+      "App Icons",
+      "Design jobs",
+      "Mobbin MCP: The design reference your AI agents are missing."
+    ],
+    "id": "reference-f8e30423-dcae-45e2-9510-4ce3049beeca",
+    "url": "https://recent.design/",
+    "capturedAt": "2026-11-30T13:14:48.287Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-f8e30423-dcae-45e2-9510-4ce3049beeca-319862ce.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "21st — React Components, Templates & Themes",
+    "summary": {
+      "en_US": "21st is a directory of React and Tailwind CSS components, templates, themes, apps, icons, and video resources. It presents copyable prompts and visual previews for finding UI patterns and starting points to use with an AI agent.",
+      "zh_TW": "21st 是 React 與 Tailwind CSS 元件、範本、主題、應用程式、圖示及影片素材的目錄。網站提供可複製的提示詞與視覺預覽，方便尋找 UI 設計模式，並搭配 AI 助理作為開發起點。"
+    },
+    "categories": [
+      "websites",
+      "ui-frameworks",
+      "ux-design"
+    ],
+    "tags": [
+      "react-components",
+      "tailwind-css",
+      "ui-blocks",
+      "website-templates",
+      "design-inspiration",
+      "ai-prompts"
+    ],
+    "observations": {
+      "en_US": [
+        "The homepage presents a directory with sections for components, themes, templates, apps, icons, and video.",
+        "The hero invites visitors to find components, copy prompts, and build polished UI with an AI agent.",
+        "The text lists examples such as animated heroes, shaders, backgrounds, buttons, AI chats, cards and grids, galleries and 3D, navigation, and sign-ins and widgets.",
+        "The screenshot uses a large, centered black headline over a pale blue-lavender abstract background, with blue calls to action.",
+        "A large product preview below the hero shows a component browsing interface and a Hover Preview example with a Copy prompt control.",
+        "The text gives publisher-stated collection figures, including 461 templates, 1,045 themes, 412 shaders, 29,000 icons, and 138 apps."
+      ],
+      "zh_TW": [
+        "首頁呈現元件、主題、範本、應用程式、圖示及影片等資源分類。",
+        "主視覺邀請訪客尋找元件、複製提示詞，並搭配 AI 助理製作精緻的 UI。",
+        "擷取文字列出的範例包括動畫主視覺、著色器、背景、按鈕、AI 聊天、卡片與網格、圖庫與 3D、導覽，以及登入介面與小工具。",
+        "截圖以淺藍紫色抽象背景襯托置中的大型黑色標題，並搭配藍色行動按鈕。",
+        "主視覺下方的大型產品預覽展示元件瀏覽介面及 Hover Preview 範例，並可見 Copy prompt 控制項。",
+        "擷取文字列出由網站提供的資源數量，包括 461 個範本、1,045 個主題、412 個著色器、29,000 個圖示及 138 個應用程式。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The homepage describes the collection as 12,000+ items; individual figures and marketing claims are publisher-provided.",
+        "The page promotes free access and one-command installation in its description, but pricing, installation, and resource interactions have not been independently verified.",
+        "The applicable license terms for individual directory resources have not been reviewed."
+      ],
+      "zh_TW": [
+        "首頁將收藏規模描述為 12,000 多項；各項數量與宣傳說法均由網站提供。",
+        "頁面描述提供免費使用及一行指令安裝，但尚未獨立確認價格、安裝方式或資源互動功能。",
+        "尚未查閱目錄中個別資源適用的授權條款。"
+      ]
+    },
+    "evidence": [
+      "React Components, Templates & Themes — 12,000+ Crafted UI | 21st",
+      "12,000+ hand-crafted React and Tailwind CSS components, templates, and shadcn themes by real design engineers. Preview live, install with one command — for you and your AI agent.",
+      "Just copy-paste\nreal designs.",
+      "Find components, copy prompts, and ship polished UI with your AI agent.",
+      "Whole templates, themes, live shaders and icons, from the same design engineers",
+      "29,000 icons",
+      "138 apps"
+    ],
+    "id": "reference-cd57c814-a2af-4065-91ad-0085c37698d2",
+    "url": "https://21st.dev/",
+    "capturedAt": "2026-11-30T13:14:54.636Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-cd57c814-a2af-4065-91ad-0085c37698d2-b45c74df.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "3D Feature Objects — MengTo Skills",
+    "summary": {
+      "en_US": "A GitHub directory for an AI-agent skill focused on 3D feature objects, with a skill file and standalone demo folder. It can serve as a starting point for exploring or creating 3D object effects in a design or coding workflow.",
+      "zh_TW": "這是 MengTo Skills 中專注於 3D 特色物件的 AI 代理技能目錄，包含技能說明檔與獨立示範資料夾，可作為探索或製作 3D 物件效果的起點。"
+    },
+    "categories": [
+      "assets",
+      "ui-frameworks"
+    ],
+    "tags": [
+      "3d",
+      "ai-agent-skills",
+      "three-dimensional-design",
+      "github-repository",
+      "interactive-demos"
+    ],
+    "observations": {
+      "en_US": [
+        "The GitHub directory contains a demo folder and a SKILL.md file.",
+        "The screenshot shows a standard GitHub repository view, with the selected directory highlighted in the left file tree and its two entries listed in the main pane.",
+        "The repository's surrounding 3D skills include topics such as cloth materials, construction sequences, falling leaves, and high-poly models."
+      ],
+      "zh_TW": [
+        "此 GitHub 目錄包含 demo 資料夾與 SKILL.md 檔案。",
+        "截圖呈現標準 GitHub 儲存庫版面：左側檔案樹反白選取此目錄，主區域列出其中兩個項目。",
+        "儲存庫中的其他 3D 技能主題包括布料材質、建築施工序列、落葉與高多邊形模型。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The screenshot shows the repository directory, not the demo itself; the skill instructions and demo behavior have not been independently reviewed or tested.",
+        "The README or skill text was not captured here, so the specific objects, workflow, and technical requirements are unclear.",
+        "The repository's licensing information is not established by this capture; review applicable terms before reuse."
+      ],
+      "zh_TW": [
+        "截圖呈現儲存庫目錄而非實際示範；尚未獨立檢視技能說明或測試示範行為。",
+        "此擷取未包含 README 或技能內容，因此具體物件、工作流程與技術需求尚不明確。",
+        "此擷取無法確認儲存庫的授權資訊；重用前請查閱適用條款。"
+      ]
+    },
+    "evidence": [
+      "3d-feature-objects",
+      "demo",
+      "SKILL.md",
+      "Publish four interactive Saltmere skills with standalone demos"
+    ],
+    "id": "reference-cb7720d1-200e-4d3b-b352-9b3674da0c0a",
+    "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/3d/3d-feature-objects",
+    "capturedAt": "2026-11-30T13:15:04.909Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-cb7720d1-200e-4d3b-b352-9b3674da0c0a-f7344f3b.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "Font In Logo",
+    "summary": {
+      "en_US": "Font In Logo is a directory connecting typefaces with recognizable brand and entertainment logos, with entries marked as verified, modified, based on, closest match, or community suggestions. Browse logo and font listings, and use its in-browser logo-text generator to explore a type style.",
+      "zh_TW": "Font In Logo 是將知名品牌與娛樂作品標誌連結至字體的目錄，條目會標示為已驗證、經修改、基於某字體、最接近的字體或社群建議。可瀏覽標誌與字體清單，並使用瀏覽器內的文字標誌產生器探索字體風格。"
+    },
+    "categories": [
+      "websites",
+      "fonts",
+      "ux-design"
+    ],
+    "tags": [
+      "font-inspiration",
+      "logo-design",
+      "brand-typography",
+      "font-directory",
+      "logo-generator"
+    ],
+    "observations": {
+      "en_US": [
+        "The site pairs well-known brand, movie, TV, game, and anime logos with typeface names and labels describing the relationship, such as Verified, Modified, Based On, The Closest Font, or Community Suggestion.",
+        "The text lists a Famous Fonts gallery, logo entries, industry categories, and a Font List organized into Sans and Serif.",
+        "The homepage hero invites visitors to search fonts used by world brands and offers a Generate a logo text action.",
+        "The screenshot uses a spacious white layout with a large, left-aligned two-line headline, a black primary button, and a row of entertainment-logo preview cards.",
+        "The header includes logo and font search, navigation for Logos, Generator, and Famous, and a Join for free button."
+      ],
+      "zh_TW": [
+        "網站將知名品牌、電影、電視、遊戲與動畫標誌配上字體名稱，並以 Verified、Modified、Based On、The Closest Font 或 Community Suggestion 等標籤說明關聯類型。",
+        "文字內容列出 Famous Fonts 展示區、標誌條目、產業分類，以及依 Sans 和 Serif 分類的字體清單。",
+        "首頁主視覺邀請訪客搜尋世界品牌使用的字體，並提供 Generate a logo text 操作。",
+        "截圖呈現留白充足的白色版面，左側是大型兩行標題、黑色主要按鈕，下方可見娛樂作品標誌預覽卡片。",
+        "頁首包含標誌與字體搜尋、Logos、Generator、Famous 導覽，以及 Join for free 按鈕。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "Typeface associations and verification labels are presented by the site and have not been independently checked; some entries are described as closest matches or community submissions rather than confirmed logo fonts.",
+        "The homepage promotes free membership and a logo-text generator, but the generator and membership flow were not tested.",
+        "The page lists some typefaces as free fonts, but licensing for individual fonts and any logo use has not been reviewed."
+      ],
+      "zh_TW": [
+        "字體關聯與驗證標籤由網站提供，尚未獨立查證；部分條目標示為最接近的字體或社群投稿，而非確認使用的標誌字體。",
+        "首頁宣傳免費會員與文字標誌產生器，但尚未測試產生器或會員流程。",
+        "頁面將部分字體標示為免費字體，但尚未查閱個別字體及標誌使用的授權條款。"
+      ]
+    },
+    "evidence": [
+      "Search 'n find fonts used by World Brands",
+      "See exactly which typefaces power the world's most recognizable logos, from Nike to Netflix, then turn that same look into a logo of your own in seconds, right in your browser.",
+      "FAMOUS FONTS",
+      "The typefaces behind iconic movie, TV, game and brand titles.",
+      "The closest font you can get for the \"Adobe Photoshop\" logo is this font",
+      "This is a community submission, and it's not verified yet.",
+      "The \"Adobe\" logo is based on this font.",
+      "The logo \"Airbnb\" uses this font and it was verified ✔️by our designers."
+    ],
+    "id": "reference-cc2cf4ea-22fc-4d9d-a0cd-4bdd6a336c32",
+    "url": "https://www.fontinlogo.com/",
+    "capturedAt": "2026-11-30T13:15:16.954Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-cc2cf4ea-22fc-4d9d-a0cd-4bdd6a336c32-4331641f.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "Landdding — Inspirational Website Designs",
+    "summary": {
+      "en_US": "Landdding is a curated directory of landing pages and website designs, with daily picks across platforms including Webflow, Framer, WordPress, Wix, and Squarespace. Browse visual examples and discover designers, categories, and templates for web design inspiration.",
+      "zh_TW": "Landdding 是精選登陸頁與網站設計的目錄，每日更新涵蓋 Webflow、Framer、WordPress、Wix 和 Squarespace 等平台的作品。可瀏覽視覺範例，探索設計師、分類與範本，尋找網站設計靈感。"
+    },
+    "categories": [
+      "websites",
+      "ux-design"
+    ],
+    "tags": [
+      "design-inspiration",
+      "design-directory",
+      "web-design",
+      "landing-pages",
+      "website-templates"
+    ],
+    "observations": {
+      "en_US": [
+        "The page presents a curated gallery of landing pages and website templates, with daily picks across five named platforms.",
+        "The screenshot shows a large introductory panel alongside publisher-stated figures of 2.8k designs, 2.2k designers, 40 categories, and 5 platforms.",
+        "Trending topic chips include Tech, Design, Sans Serif, Software, Service, and Agency.",
+        "The gallery uses a multi-column grid of website previews, with creator names and upvote counts beneath the cards.",
+        "The top navigation includes Daily, Weekly, Design, AI, Other Categories, and Templates; a search field and site-submission button are also visible.",
+        "The page invites designers to submit sites and includes an advertisement for Modulify among the gallery previews."
+      ],
+      "zh_TW": [
+        "頁面呈現精選登陸頁與網站範本圖庫，並介紹涵蓋五個平台的每日精選。",
+        "截圖中的大型介紹區旁列出網站提供的數字：2.8k 個設計、2.2k 位設計師、40 個分類及 5 個平台。",
+        "熱門主題標籤包括 Tech、Design、Sans Serif、Software、Service 和 Agency。",
+        "圖庫以多欄網格呈現網站預覽，卡片下方標示創作者名稱與 upvote 數量。",
+        "上方導覽列包含 Daily、Weekly、Design、AI、Other Categories 和 Templates；畫面也可見搜尋欄及提交網站按鈕。",
+        "頁面邀請設計師提交網站，圖庫中另有 Modulify 廣告。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The design, designer, category, and platform counts are publisher-provided and were not independently verified.",
+        "The gallery is a directory linking to separately hosted websites; their content, availability, and licensing terms have not been reviewed.",
+        "Search, category navigation, upvoting, and submission interactions have not been tested."
+      ],
+      "zh_TW": [
+        "設計、設計師、分類及平台數量均由網站提供，未經獨立查證。",
+        "此圖庫是連結至外部網站的目錄；尚未查閱那些網站的內容、可用性或授權條款。",
+        "尚未測試搜尋、分類導覽、投票或提交功能。"
+      ]
+    },
+    "evidence": [
+      "Inspirational new website designs - Landdding",
+      "Find daily new web designs submitted to Landdding for showcasing their great design and getting upvotes from the community of web designers.",
+      "The curated gallery of landing pages and website templates that designers bookmark — fresh picks every day across Webflow, Framer, WordPress, Wix and Squarespace.",
+      "DESIGNS\n2.8k",
+      "DESIGNERS\n2.2k",
+      "CATEGORIES\n40",
+      "PLATFORMS\n5"
+    ],
+    "id": "reference-7fc2c2be-615f-4093-8c93-7e5a281489d5",
+    "url": "https://landdding.com/",
+    "capturedAt": "2026-11-30T13:15:14.983Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-7fc2c2be-615f-4093-8c93-7e5a281489d5-e0c259d8.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "Header Design — Animated Website Headers with Prompts and Code",
+    "summary": {
+      "en_US": "Header Design is a catalog of animated website hero headers, including 3D, WebGL, and scroll-driven examples. Each header is presented with a prompt and source code for use with AI builders such as Claude Code, Cursor, or Lovable.",
+      "zh_TW": "Header Design 是動態網站主視覺區塊目錄，收錄 3D、WebGL 與捲動驅動範例。每個區塊都附有提示詞與原始碼，可搭配 Claude Code、Cursor 或 Lovable 等 AI 建站工具使用。"
+    },
+    "categories": [
+      "websites",
+      "ux-design",
+      "assets"
+    ],
+    "tags": [
+      "web-design",
+      "design-inspiration",
+      "website-templates",
+      "ai-prompts",
+      "scroll-animation",
+      "webgl"
+    ],
+    "observations": {
+      "en_US": [
+        "The page presents a gallery of website headers, with visible examples for pool, perfume, coffee, snack, and bracelet-shop sites.",
+        "The page says each header comes with a prompt and full source code, and names Claude Code, Cursor, and Lovable as intended tools.",
+        "Visible browse controls include Featured, Popular, New, and Free + Pro; their behavior was not tested.",
+        "The screenshot uses a warm cream background, orange accents, oversized two-line headline typography, and a soft grid with an orange glow behind the hero.",
+        "A large tilted promotional card with gift imagery and an orange lifetime-pass strip sits beside the hero copy; header preview cards begin below the browse controls."
+      ],
+      "zh_TW": [
+        "頁面以圖庫方式展示網站主視覺區塊，畫面可見泳池、香水、咖啡、零食及手環商店等範例。",
+        "頁面表示每個區塊都附有提示詞與完整原始碼，並列出 Claude Code、Cursor 和 Lovable 作為適用工具。",
+        "可見 Featured、Popular、New 與 Free + Pro 瀏覽控制項；尚未測試其操作。",
+        "截圖採暖奶油色背景與橘色點綴，以超大型雙行標題搭配淡淡的網格和主視覺後方橘色光暈。",
+        "主視覺文案旁有一張大型傾斜促銷卡，呈現禮物圖像與橘色終身通行證橫條；瀏覽控制項下方開始出現標頭預覽卡片。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The page advertises a $129 lifetime pass against a $258 price and a Black Friday offer; pricing and promotional terms are publisher-provided and may change.",
+        "The page describes access to current and future headers, but the applicable license terms for the source code and individual design resources have not been reviewed.",
+        "Header previews, prompts, source code, and browsing controls have not been independently tested. The page’s feature descriptions are publisher-provided."
+      ],
+      "zh_TW": [
+        "頁面宣傳 $129 終身通行證，並列出 $258 價格及 Black Friday 優惠；價格與促銷條件由網站提供，可能變動。",
+        "頁面描述可取得目前及未來的標頭素材，但尚未查閱原始碼及個別設計資源適用的授權條款。",
+        "尚未獨立測試標頭預覽、提示詞、原始碼或瀏覽控制項；功能說明依據網站提供的資訊。"
+      ]
+    },
+    "evidence": [
+      "3D, WebGL and scroll-driven hero sections. Every header comes with its prompt and full source code, ready for Claude Code, Cursor or Lovable.",
+      "WOW-LEVEL\nWEBSITE HEADERS",
+      "Pick a header, paste its prompt into your AI builder, and watch it come to life, exactly as you saw it.",
+      "Featured",
+      "Free + Pro",
+      "Every header here and every one still to come, paid for once."
+    ],
+    "id": "reference-81e8d6f5-0656-4f23-83e7-18ff62b05bd3",
+    "url": "https://header.design/",
+    "capturedAt": "2026-11-30T13:15:39.478Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-81e8d6f5-0656-4f23-83e7-18ff62b05bd3-f7004f29.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "AI Skills for Building Better Interfaces",
+    "summary": {
+      "en_US": "Emil Kowalski’s collection of AI skills helps agents build, refine, and review interfaces, with guidance on animation, gestures, mobile details, and UI libraries. Skills are grouped into project stages, with example workflows for building new UI, fixing existing apps, and mobile work.",
+      "zh_TW": "Emil Kowalski 的 AI 技能集協助代理程式打造、改善與檢視介面，內容涵蓋動畫、手勢、行動裝置細節及 UI 函式庫。技能依專案階段分類，並提供打造新介面、改善既有應用程式及行動裝置開發的工作流程範例。"
+    },
+    "categories": [
+      "creative-tools",
+      "ux-design",
+      "websites"
+    ],
+    "tags": [
+      "ai-skills",
+      "interface-design",
+      "animation",
+      "gestures",
+      "mobile-design",
+      "claude-skills"
+    ],
+    "observations": {
+      "en_US": [
+        "The site presents 19 skills, grouped into stages such as Before you build, Building the interface, Refining and reviewing, and Looking at the whole app.",
+        "Examples include Animation Vocabulary, Pick a UI Library, Design Engineering, Animate, Gestures, Mobile Native, Break UI, and Review Animations.",
+        "Three example workflows combine skills for building something new, fixing an existing app, and building for mobile.",
+        "The screenshot shows a light page with a fixed left navigation organized by skill group, a large black headline, and rounded skill preview cards with dark thumbnails and cyan graphics.",
+        "The screenshot and captured text show an install command and publisher-stated GitHub stars and installs; these claims have not been independently verified."
+      ],
+      "zh_TW": [
+        "網站介紹 19 項技能，依「開始建置前」、「打造介面」、「改善與檢視」及「檢視整個應用程式」等階段分類。",
+        "範例技能包括 Animation Vocabulary、Pick a UI Library、Design Engineering、Animate、Gestures、Mobile Native、Break UI 和 Review Animations。",
+        "網站提供三種技能組合工作流程，分別用於打造新介面、改善既有應用程式及行動裝置開發。",
+        "截圖呈現淺色頁面，左側固定導覽依技能群組排列；主區有大型黑色標題，以及帶有深色縮圖與青色圖案的圓角技能預覽卡片。",
+        "截圖與擷取文字顯示安裝指令，以及由發布者提供的 GitHub 星數與安裝數；這些說法未經獨立查證。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The page describes skills for AI agents and shows an install command, but installation and skill behavior have not been tested.",
+        "The displayed GitHub star and install counts are publisher-provided and may change.",
+        "The screenshot shows only the beginning of the skill catalog; detailed skill contents and any applicable license terms were not reviewed."
+      ],
+      "zh_TW": [
+        "頁面介紹供 AI 代理程式使用的技能並顯示安裝指令，但尚未測試安裝或技能實際行為。",
+        "頁面顯示的 GitHub 星數與安裝數由發布者提供，且可能變動。",
+        "截圖僅呈現技能目錄的開頭；尚未查閱各項技能的完整內容及適用授權條款。"
+      ]
+    },
+    "evidence": [
+      "AI Skills for Building Better Interfaces",
+      "By Emil Kowalski, for people who want to build beautiful things.",
+      "Available skills 19",
+      "Ordered in the way you’d reach for them in an actual project.",
+      "Build Something New",
+      "Fix an Existing App",
+      "Build for Mobile",
+      "61,366\nGitHub stars\n4.2M\nInstalls on skills.sh"
+    ],
+    "id": "reference-2da45463-12cc-4ce7-bdbe-01669b35abb8",
+    "url": "https://aiforui.dev/skills",
+    "capturedAt": "2026-11-30T13:19:30.500Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-2da45463-12cc-4ce7-bdbe-01669b35abb8-7c462c3c.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "DesignBookmark Motion",
+    "summary": {
+      "en_US": "A browsable collection of animated UI components, with live previews and prompts to recreate components using Claude or Codex. Explore examples across buttons, inputs, navigation, cards, AI, and text.",
+      "zh_TW": "可瀏覽的動態 UI 元件收藏，提供即時預覽與提示詞，協助使用 Claude 或 Codex 重現元件。內容涵蓋按鈕、輸入欄、導覽、卡片、AI 與文字效果。"
+    },
+    "categories": [
+      "websites",
+      "ux-design",
+      "assets"
+    ],
+    "tags": [
+      "animation",
+      "ui-components",
+      "motion-design",
+      "micro-interactions"
+    ],
+    "observations": {
+      "en_US": [
+        "The page presents animated components that run live and offers prompts intended for use with Claude or Codex to build them into a project.",
+        "Visible category controls include All, Buttons, Inputs, Navigation, Cards, AI, Text, and Saved.",
+        "The visible component examples include Squash zip, Date range, Dust delete, Thinking sphere, Cookie bite, and Storage meter.",
+        "The screenshot uses a dark interface with a left navigation sidebar and a three-column grid of rounded component cards. Cards show animation previews, names, and Claude, Codex, and Copy code controls.",
+        "Several previews show distinct UI patterns, including a calendar date-range selector, a delete confirmation with Undo, and a storage meter."
+      ],
+      "zh_TW": [
+        "頁面展示可即時運行的動態元件，並提供供 Claude 或 Codex 使用的提示詞，協助將元件加入專案。",
+        "可見的分類控制項包括 All、Buttons、Inputs、Navigation、Cards、AI、Text 與 Saved。",
+        "畫面中的元件範例包括 Squash zip、Date range、Dust delete、Thinking sphere、Cookie bite 與 Storage meter。",
+        "截圖採深色介面，左側為導覽欄，主要區域以三欄圓角卡片網格呈現元件動畫預覽、名稱，以及 Claude、Codex 和 Copy code 控制項。",
+        "多個預覽展示不同 UI 模式，例如日期範圍選擇器、含 Undo 的刪除確認訊息，以及儲存空間用量表。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The page describes prompts for Claude or Codex; the prompt output and component behavior have not been independently tested.",
+        "The page’s Copy code and category controls are visible, but their interactions have not been tested.",
+        "Any terms or licensing applicable to copied component code have not been reviewed."
+      ],
+      "zh_TW": [
+        "頁面表示提示詞可供 Claude 或 Codex 使用；尚未獨立測試提示詞輸出或元件行為。",
+        "畫面可見 Copy code 與分類控制項，但尚未測試其互動功能。",
+        "尚未查閱複製元件程式碼適用的條款或授權。"
+      ]
+    },
+    "evidence": [
+      "Animated components, running live.",
+      "Copy one for Claude or Codex, paste it into your project, and it builds it for you.",
+      "All",
+      "Buttons",
+      "Inputs",
+      "Navigation",
+      "Cards",
+      "AI",
+      "Text",
+      "Squash zip",
+      "Date range",
+      "Dust delete"
+    ],
+    "id": "reference-af02eded-3bc9-49d0-9e5e-bba6f82043d5",
+    "url": "https://designbookmark.com/motion",
+    "capturedAt": "2026-11-30T13:19:35.605Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-af02eded-3bc9-49d0-9e5e-bba6f82043d5-e88ef2e2.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "Fabric 提示詞教學：GitHub 近 3 萬星開源 AI 框架怎麼用？200+ 模板一鍵提煉 YouTube 與論文重點",
+    "summary": {
+      "en_US": "An AI Post Hub guide to Fabric, an open-source framework that organizes reusable AI prompts as Markdown patterns. It explains how to apply patterns such as extract_wisdom to process long videos, papers, and other text, with both copy-and-paste and command-line workflows.",
+      "zh_TW": "AI郵報的 Fabric 教學，介紹這套以 Markdown Patterns 整理可重複使用提示詞的開源框架。文章說明如何用 extract_wisdom 等模板處理長影片、論文與其他文字，並示範複製貼上及命令列工作流程。"
+    },
+    "categories": [
+      "websites",
+      "creative-tools"
+    ],
+    "tags": [
+      "ai-prompts",
+      "open-source",
+      "markdown",
+      "youtube-summaries",
+      "knowledge-management"
+    ],
+    "observations": {
+      "en_US": [
+        "The article describes Fabric as a modular, open-source AI framework whose task-specific Patterns are Markdown prompt templates.",
+        "It discusses patterns including extract_wisdom, analyze_claims, summarize_paper, create_quiz, and improve_writing, among others.",
+        "The guide presents two usage routes: copy a pattern from GitHub into a chat assistant, or use the command-line tool in a pipeline.",
+        "Example workflows cover extracting takeaways from YouTube transcripts and papers, reviewing claims, generating quizzes, and summarizing meetings.",
+        "The screenshot shows a centered article column on a white background, with a large bold Chinese serif headline, concise deck, and a wide dark hero image containing a purple-blue abstract form.",
+        "The site header includes a promotional strip, centered publication name, navigation links, and Sign in and Subscribe controls."
+      ],
+      "zh_TW": [
+        "文章將 Fabric 介紹為開源模組化 AI 框架，並以 Markdown 提示詞模板 Patterns 對應不同任務。",
+        "文中討論 extract_wisdom、analyze_claims、summarize_paper、create_quiz 和 improve_writing 等模板。",
+        "指南提供兩種使用方式：從 GitHub 複製模板到聊天助手，或以命令列工具串接工作流程。",
+        "示範情境涵蓋整理 YouTube 字幕與論文、檢查主張、生成測驗及摘要會議內容。",
+        "截圖呈現白色背景上的置中文章欄，搭配大型粗體中文襯線標題、簡介，以及含紫藍色抽象造型的寬幅深色主圖。",
+        "頁首可見促銷橫幅、置中的出版品牌、導覽連結，以及 Sign in 和 Subscribe 控制項。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The GitHub star count, template count, and claims about usage speed or output quality are stated by the article and were not independently verified.",
+        "The article describes Fabric commands, model integrations, and example workflows; these were not tested.",
+        "The article points to external repositories and services. Their terms and licenses were not reviewed."
+      ],
+      "zh_TW": [
+        "GitHub 星數、模板數量，以及速度或輸出品質等說法均來自文章，未經獨立查證。",
+        "文章描述的 Fabric 指令、模型串接及工作流程範例尚未實際測試。",
+        "文章連結至外部儲存庫與服務；尚未查閱其條款與授權。"
+      ]
+    },
+    "evidence": [
+      "Fabric 提示詞教學：GitHub 近 3 萬星開源 AI 框架怎麼用？200+ 模板一鍵提煉 YouTube 與論文重點",
+      "這篇 Fabric 提示詞實戰教學，完整拆解資安專家 Daniel Miessler 發起、GitHub 近 3 萬星的開源模組化 AI 框架。",
+      "每個模板裡面都嚴格劃分了「專家身分定義、核心目標、逐步拆解步驟、嚴格輸出格式與禁止廢話清單」五大區塊。",
+      "所有 Fabric 提示詞模板都只是純文字的 system.md 檔案"
+    ],
+    "id": "reference-05ec5aa7-76a5-4338-959c-032105d930bb",
+    "url": "https://www.aiposthub.com/fabric-open-source-ai-prompt-patterns-youtube-summary/",
+    "capturedAt": "2026-11-30T13:19:27.812Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-05ec5aa7-76a5-4338-959c-032105d930bb-ce4ad8dd.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "Impeccable — Design Skills for AI Agents",
+    "summary": {
+      "en_US": "Impeccable provides design skills and commands for AI coding agents to create and refine interfaces while respecting a project’s existing design system. It also presents design checks, a browser-based live mode, and tools for documenting product and design context.",
+      "zh_TW": "Impeccable 提供 AI 程式代理可使用的設計技能與指令，協助建立及改善介面，同時遵循專案既有的設計系統。網站也介紹設計檢查、瀏覽器即時模式，以及整理產品與設計脈絡的工具。"
+    },
+    "categories": [
+      "websites",
+      "creative-tools",
+      "ux-design"
+    ],
+    "tags": [
+      "ai-design-tools",
+      "ai-coding-agents",
+      "design-systems",
+      "ui-design",
+      "design-review",
+      "web-design"
+    ],
+    "observations": {
+      "en_US": [
+        "The page presents commands for creating, refining, simplifying, and evaluating interfaces, including polish, clarify, critique, audit, and animate.",
+        "It describes preserving a project's existing colors, components, and design rules, with PRODUCT.md and DESIGN.md used to capture context.",
+        "A design-checking hook is presented as detecting interface issues during agent edits without an AI model or API key.",
+        "The page features a demo for improving a sample team-invitation interface, with visible form controls and a command preview.",
+        "The screenshot uses a light neutral background, restrained black typography, teal navigation accent, and a large rounded demo panel with a sample interface beside a command explanation.",
+        "The captured text lists support for Codex CLI, Claude Code, GitHub Copilot, Cursor, Gemini CLI, and other agent tools."
+      ],
+      "zh_TW": [
+        "頁面介紹用於建立、改善、簡化及評估介面的指令，包括 polish、clarify、critique、audit 和 animate。",
+        "網站說明工具會保留專案既有的色彩、元件與設計規則，並以 PRODUCT.md 和 DESIGN.md 記錄產品及設計脈絡。",
+        "頁面介紹一種設計檢查 hook，可在代理修改介面時偵測問題，且不需 AI 模型或 API 金鑰。",
+        "頁面展示改善團隊邀請介面的範例，包含表單控制項與指令預覽。",
+        "截圖採淺色中性色背景、簡潔黑色字體與青綠導覽點綴；大型圓角示範面板將介面預覽與指令說明並列。",
+        "擷取文字列出 Codex CLI、Claude Code、GitHub Copilot、Cursor、Gemini CLI 等支援工具。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The page describes the product's capabilities and supported tools; workflows, installation, and design checks have not been independently tested.",
+        "The page links to a GitHub project and installation options, but repository details, current availability, and applicable license terms have not been reviewed.",
+        "Testimonials and performance or quality claims shown in the captured text are publisher-provided."
+      ],
+      "zh_TW": [
+        "產品功能與支援工具依據頁面說明；尚未獨立測試其工作流程、安裝方式或設計檢查。",
+        "頁面連結至 GitHub 專案與安裝選項，但尚未查閱儲存庫詳細資料、目前可用性及適用授權條款。",
+        "擷取文字中的使用者推薦，以及效能或品質相關說法均由發布者提供。"
+      ]
+    },
+    "evidence": [
+      "The missing design vocabulary for agents.",
+      "Impeccable gives your agent the design expertise to build from scratch, improve what you have, and stay true to your design system.",
+      "62 checks ↗ catch the defaults agents keep reaching for before they become your design.",
+      "The design hook checks UI edits and sends findings back to your agent. It runs in code, without an AI model or API key.",
+      "Install via\nCLI\nCodex\nClaude plugin\nskills.sh"
+    ],
+    "id": "reference-afaf3651-9443-4214-b31c-dffd669112d5",
+    "url": "https://impeccable.style/#language",
+    "capturedAt": "2026-11-30T13:19:40.406Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-afaf3651-9443-4214-b31c-dffd669112d5-f6c6b3e7.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "Grainient — Gradients, Animated Backgrounds & Shader Tool",
+    "summary": {
+      "en_US": "Grainient is a subscription resource library of grainy and smooth gradients, animated backgrounds, and AI-generated backgrounds, with a shader tool for creating custom visuals. Its collections offer visual starting points for interface, web, and branding work.",
+      "zh_TW": "Grainient 是訂閱制素材庫，提供顆粒與平滑漸層、動畫背景及 AI 生成背景，並附有可製作自訂視覺的著色器工具。各式素材集可作為介面、網頁與品牌設計的視覺起點。"
+    },
+    "categories": [
+      "assets",
+      "websites",
+      "ux-design"
+    ],
+    "tags": [
+      "gradients",
+      "animated-backgrounds",
+      "grainy-textures",
+      "ai-generated-backgrounds",
+      "shader-tool",
+      "web-design"
+    ],
+    "observations": {
+      "en_US": [
+        "The site presents collections of grainy and smooth gradients, abstract animated gradients, and AI-generated backgrounds.",
+        "The homepage describes a real-time shader tool for designing custom gradients.",
+        "Featured collections include dither gradients, hero gradients, mesh gradients, and backgrounds.",
+        "The screenshot shows a black hero with centered white type and a large blurred, multicolor gradient flowing along the bottom edge.",
+        "Navigation links to Collections, Animated Gradients, Shader Tool, Pricing, Request, and FAQ.",
+        "The page describes access through yearly Pro plans or a lifetime purchase; downloads and tool interactions have not been tested."
+      ],
+      "zh_TW": [
+        "網站提供顆粒與平滑漸層、抽象動畫漸層及 AI 生成背景等素材集。",
+        "首頁介紹可即時設計自訂漸層的著色器工具。",
+        "精選素材集包括抖色漸層、主視覺漸層、網格漸層與背景。",
+        "截圖以黑色主視覺搭配置中的白色文字，底部延伸著大型模糊多色漸層。",
+        "導覽列連結至 Collections、Animated Gradients、Shader Tool、Pricing、Request 和 FAQ。",
+        "頁面描述可透過年度 Pro 方案或終身購買取得素材；尚未測試下載或工具互動。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The description of 1,000+ assets and the site's licensing and commercial-use claims are publisher-provided; linked license terms have not been reviewed.",
+        "Pricing, access, downloads, and the shader tool's behavior have not been independently tested."
+      ],
+      "zh_TW": [
+        "超過 1,000 項素材的數量，以及網站對授權和商業用途的說明均由發布者提供；尚未查閱連結的完整授權條款。",
+        "尚未獨立測試價格、素材取得方式、下載或著色器工具的操作。"
+      ]
+    },
+    "evidence": [
+      "Meet Grainient 2.0",
+      "Discover the Best\nGradients on the Internet.",
+      "Grainient combines Grainy and smooth Gradients, Animated Gradients, AI backgrounds, and a shader tool to help you design interfaces that move, engage, and convert.",
+      "( 387 ) Gradients",
+      "( 511 ) Gradients",
+      "( 90 ) Gradients",
+      "( 556 ) Backgrounds",
+      "Design custom gradients with precision using a real-time shader tool built for modern interfaces.",
+      "One license, endless use. Create freely with Boundless commercial access for personal and client work."
+    ],
+    "id": "reference-fc014052-a582-4e93-9c45-c3618da25669",
+    "url": "https://grainient.supply/",
+    "capturedAt": "2026-11-30T13:19:44.249Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-fc014052-a582-4e93-9c45-c3618da25669-cc7c8d04.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "Gridray — X-ray any website",
+    "summary": {
+      "en_US": "Gridray is a Chrome extension for measuring UI directly on a webpage: drag a frame over an element to inspect its spacing, dimensions, corner radii, and 4px grid. The page presents a connector-management card as a visual demo of the measurement workflow.",
+      "zh_TW": "Gridray 是用於直接測量網頁 UI 的 Chrome 擴充功能：拖曳框選介面元素，即可查看間距、尺寸、圓角與 4px 網格。頁面以連接器管理卡片展示測量工具的使用情境。"
+    },
+    "categories": [
+      "websites",
+      "creative-tools",
+      "ux-design"
+    ],
+    "tags": [
+      "chrome-extension",
+      "ui-measurement",
+      "design-tool",
+      "web-design",
+      "spacing"
+    ],
+    "observations": {
+      "en_US": [
+        "The page describes a workflow of holding Shift and dragging over any UI to inspect it.",
+        "The screenshot shows a dark landing page with a centered wordmark and headline above a large dotted demo panel.",
+        "Inside the demo panel is a dark Connectors card listing Figma, Linear, Notion, and Gmail with connection states and action buttons.",
+        "The demo panel has a small “Try it” label, and the footer repeats the instruction to drag across the card.",
+        "The page says the extension is available on desktop only."
+      ],
+      "zh_TW": [
+        "頁面描述的操作方式是按住 Shift 並在任意 UI 上拖曳，以檢視介面。",
+        "截圖呈現深色首頁，置中的品牌標誌與標題位於大型點狀示範面板上方。",
+        "示範面板中有深色 Connectors 卡片，列出 Figma、Linear、Notion 和 Gmail，以及各自的連線狀態與操作按鈕。",
+        "示範面板左上有「Try it」標籤，頁尾再次提示可在卡片上拖曳。",
+        "頁面表示此擴充功能僅供桌面使用。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "Measurement details are based on the manifest description; the screenshot demonstrates the interface but does not show measured values.",
+        "The landing page points to a Chrome extension, but its installation, measurement behavior, and connector actions have not been tested.",
+        "The page does not establish pricing or licensing terms; those details were not reviewed."
+      ],
+      "zh_TW": [
+        "測量功能細節依據 manifest 描述；截圖展示介面，但未顯示實際測量數值。",
+        "首頁連結至 Chrome 擴充功能，但尚未測試安裝、測量功能或連接器操作。",
+        "頁面未說明價格或授權條款；相關資訊尚未查閱。"
+      ]
+    },
+    "evidence": [
+      "Gridray — X-ray any website",
+      "X-ray any website: drag a frame over any UI and see its spacing, sizes, radii and 4px grid, measured live from the page. A Chrome extension for designers.",
+      "Hold Shift and drag over any UI.",
+      "Available on desktop only.",
+      "Connectors"
+    ],
+    "id": "reference-f4ed0b53-72c1-49e3-a378-f5c02831b63a",
+    "url": "https://gridray.dev/",
+    "capturedAt": "2026-11-30T13:19:37.253Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-f4ed0b53-72c1-49e3-a378-f5c02831b63a-7bc48091.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "Bencho — Interactive React UI Components & Micro-interactions",
+    "summary": {
+      "en_US": "Bencho is a library of interactive React components and micro-interactions for AI-assisted and other product development. Browse examples by interaction type, and explore its component, sound, and MCP offerings.",
+      "zh_TW": "Bencho 提供互動式 React 元件與微互動範例，供 AI 輔助及其他產品開發使用。可依互動類型瀏覽範例，並探索其元件、音效與 MCP 服務。"
+    },
+    "categories": [
+      "websites",
+      "ui-frameworks",
+      "ux-design"
+    ],
+    "tags": [
+      "react-components",
+      "ui-blocks",
+      "micro-interactions",
+      "interactive-design",
+      "ai-agents",
+      "motion-design"
+    ],
+    "observations": {
+      "en_US": [
+        "The homepage presents an interactive React component library aimed at AI agents, with examples described as ready to add to projects.",
+        "Visible interaction categories include Hover, Press, Drag, Slide, Swipe, Type, Select, and Loading.",
+        "The gallery preview cards show varied UI examples, including a Huddle card, stacked bars, image compare, and a sponsored Mobbin card.",
+        "The page also promotes Bencho Sounds, a build-your-own-product area, and Bencho MCP for AI tools.",
+        "The screenshot uses a spacious white layout, centered bold hero typography, subtle dotted decoration, pill-shaped category controls, and large rounded preview cards."
+      ],
+      "zh_TW": [
+        "首頁介紹以 AI agent 為目標對象的互動式 React 元件庫，並稱範例可加入專案使用。",
+        "可見的互動分類包括 Hover、Press、Drag、Slide、Swipe、Type、Select 與 Loading。",
+        "畫廊預覽卡片展示多種 UI 範例，包括 Huddle 卡片、堆疊長條、圖片比較，以及標示為贊助內容的 Mobbin 卡片。",
+        "頁面也推廣 Bencho Sounds、組合完整產品的區域，以及供 AI 工具使用的 Bencho MCP。",
+        "截圖採寬敞的白色版面，以置中的粗體主標題、細微點狀裝飾、膠囊形分類控制項及大型圓角預覽卡片構成。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The page describes Pro as including source code, downloads, Bencho MCP, and an unlimited bench; these offerings have not been independently verified.",
+        "The page lists Pro at €99 yearly or €129 once for Forever. Pricing and plan terms are publisher-provided and may change.",
+        "The page describes personal, commercial, and client use, with a restriction against redistributing blocks as a kit or library; review the full license before reuse.",
+        "The page's usage figure and feature claims are publisher-provided. Component interactions and MCP have not been tested."
+      ],
+      "zh_TW": [
+        "頁面表示 Pro 方案包含原始碼、下載、Bencho MCP 及不限量的 bench；這些內容尚未獨立查證。",
+        "頁面列出 Pro 年繳 €99，或一次支付 €129 購買 Forever；價格與方案條款由網站提供，可能變動。",
+        "頁面表示可用於個人、商業及客戶專案，但不得將元件原樣重新散布為套件或資料庫；重用前請查閱完整授權。",
+        "使用人數及功能說明均由網站提供。尚未測試元件互動或 MCP。"
+      ]
+    },
+    "evidence": [
+      "Interactive UI Library\nfor AI Agents",
+      "A library of interactive React components and micro‑interactions your AI agent can build with, ready to drop into any project.",
+      "Used by 15,389 designers and developers at",
+      "Access 190+ blocks, 180+ sounds and MCP integration.",
+      "Pro is €99 a year and renews until you cancel. Forever is €129, paid once — nothing renews, and new blocks and sounds keep coming.",
+      "Anything you make: apps, sites, products and client work, personal or commercial, with no credit needed. Just don't pass the blocks on as they are, as a kit or library of your own. The Licence has the details."
+    ],
+    "id": "reference-e398b7e2-b7b9-40ee-8ff5-f443a4df0f7f",
+    "url": "https://bencho.dev/",
+    "capturedAt": "2026-11-30T13:19:52.297Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-e398b7e2-b7b9-40ee-8ff5-f443a4df0f7f-e0bc7316.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "Arc UI",
+    "summary": {
+      "en_US": "Arc is a library of animated React components and blocks for shadcn and Next.js projects, with installation through the shadcn CLI or an MCP server for AI coding tools. Its free core and paid Pro collection offer reusable interface patterns, from everyday controls to charts and dashboards.",
+      "zh_TW": "Arc 是提供給 shadcn 與 Next.js 專案使用的動態 React 元件與區塊庫，可透過 shadcn CLI 或供 AI 程式工具使用的 MCP 伺服器安裝。免費核心與付費 Pro 收藏涵蓋日常控制項、圖表及儀表板等可重用介面模式。"
+    },
+    "categories": [
+      "ui-frameworks",
+      "websites",
+      "ux-design"
+    ],
+    "tags": [
+      "react-components",
+      "ui-components",
+      "ui-blocks",
+      "shadcn",
+      "motion-design"
+    ],
+    "observations": {
+      "en_US": [
+        "The page describes 258 animated components and 132 blocks, and says they can be added with the shadcn CLI or MCP server.",
+        "The page separates its free core from Arc Pro: it states 122 components and 22 blocks are free, while Pro includes 136 components and 110 blocks.",
+        "Examples include command palettes, menus, dialogs, tabs, date pickers, charts, dashboards, and a kanban board.",
+        "The screenshot shows a spacious light homepage with a large rounded hero panel, oversized centered type, and a soft pastel gradient at its edges.",
+        "Below the hero, a grayscale row of company marks and introductory content previews component examples; the visible navigation links to Components, Blocks, Screens, Showcase, and Pricing."
+      ],
+      "zh_TW": [
+        "頁面介紹 258 個動態元件與 132 個區塊，並表示可透過 shadcn CLI 或 MCP 伺服器加入。",
+        "頁面區分免費核心與 Arc Pro：免費方案列出 122 個元件及 22 個區塊；Pro 則列出 136 個元件及 110 個區塊。",
+        "範例包括命令面板、選單、對話框、分頁、日期選擇器、圖表、儀表板及看板。",
+        "截圖呈現寬敞的淺色首頁：大型圓角主視覺面板置中排版，邊緣帶有柔和的粉彩漸層。",
+        "主視覺下方有灰階品牌標誌列與元件範例介紹；導覽列可見 Components、Blocks、Screens、Showcase 和 Pricing。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "Component and block counts, plan inclusions, and marketing claims are publisher-provided and were not independently verified.",
+        "The page advertises Arc Pro and a Black Friday discount; pricing and promotional terms may change.",
+        "The component installation and MCP workflow, individual components, and applicable license terms have not been independently tested or reviewed."
+      ],
+      "zh_TW": [
+        "元件與區塊數量、方案內容及行銷說法均由網站提供，未經獨立查證。",
+        "頁面宣傳 Arc Pro 與黑色星期五折扣；價格及促銷條件可能變動。",
+        "尚未獨立測試元件安裝、MCP 工作流程或個別元件，也未查閱適用的完整授權條款。"
+      ]
+    },
+    "evidence": [
+      "The React UI library your\nAI agents can build with.",
+      "258 animated components and 132 blocks. Add them with the shadcn CLI or the MCP server.",
+      "122 components, 22 blocks",
+      "136 components, 110 blocks",
+      "One command, source in your project."
+    ],
+    "id": "reference-8b6cfc29-a90d-48ec-a1e4-801d443e682f",
+    "url": "https://uiarc.dev/",
+    "capturedAt": "2026-11-30T13:19:46.462Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-8b6cfc29-a90d-48ec-a1e4-801d443e682f-fe7e78bd.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "uberdesigner — AI Website Templates & UI Components",
+    "summary": {
+      "en_US": "uberdesigner offers design-led website templates, components, and tools for AI coding workflows. Each template is presented with a prompt, a Vite + React project, and a Figma file, for use with tools such as Claude Code, Codex, Cursor, and Lovable.",
+      "zh_TW": "uberdesigner 提供面向 AI 程式開發流程的設計範本、元件與工具。每個範本都附有提示詞、Vite + React 專案及 Figma 檔案，可搭配 Claude Code、Codex、Cursor 和 Lovable 等工具使用。"
+    },
+    "categories": [
+      "websites",
+      "ui-frameworks",
+      "ux-design",
+      "assets"
+    ],
+    "tags": [
+      "website-templates",
+      "ai-prompts",
+      "figma",
+      "react-template",
+      "design-inspiration",
+      "ui-components"
+    ],
+    "observations": {
+      "en_US": [
+        "The site presents templates, components, and tools intended for use with AI coding agents.",
+        "It says each template comes as an agent prompt, a Vite + React project, and a Figma file.",
+        "The homepage shows a library preview grid with varied website designs, including editorial, portfolio, and dark dashboard-style examples.",
+        "Navigation links to the library, templates, image, effects, MCP, studio, and pricing.",
+        "The page names Claude Code, Codex, Cursor, and Lovable as supported tools.",
+        "The layout uses a spacious white background, centered oversized headline, purple call-to-action styling, and a large preview panel over a mountain backdrop."
+      ],
+      "zh_TW": [
+        "網站介紹可搭配 AI 程式代理使用的範本、元件與工具。",
+        "頁面表示每個範本都包含代理提示詞、Vite + React 專案及 Figma 檔案。",
+        "首頁展示範本預覽網格，設計風格多樣，包括編輯風格、作品集及深色儀表板介面。",
+        "導覽列連結至 Library、Templates、Image、Effects、MCP、Studio 和 Pricing。",
+        "頁面列出 Claude Code、Codex、Cursor 與 Lovable 等適用工具。",
+        "版面以寬敞的白色背景、置中的大型標題、紫色行動按鈕，以及置於山景背景上的大型預覽面板為特色。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The page lists free prompts and paid monthly or yearly plans; displayed prices and promotional terms may change.",
+        "The page advertises commercial and client work, but the full license terms have not been reviewed.",
+        "Template counts and claims about design quality, rebuilding, and compatibility are publisher-provided; the templates and integrations have not been independently tested."
+      ],
+      "zh_TW": [
+        "頁面列出免費提示詞及付費月繳、年繳方案；顯示價格與促銷條件可能變動。",
+        "頁面宣稱可用於商業及客戶專案，但尚未查閱完整授權條款。",
+        "範本數量及設計品質、重建流程與相容性的說法均由網站提供；尚未獨立測試範本或整合功能。"
+      ]
+    },
+    "evidence": [
+      "Just copy-paste\naward level designs",
+      "Use templates, components and tools built by real designers, so what you ship never looks like slop",
+      "Every template comes three ways: a prompt for your agent, the Vite + React project, and the Figma file.",
+      "works with Claude Code, Cursor, Replit, Lovable, Codex",
+      "Commercial and client work"
+    ],
+    "id": "reference-e1d2ecd0-ac2c-4bca-b209-5867b0fa624e",
+    "url": "https://uberdesigner.ai/",
+    "capturedAt": "2026-11-30T13:19:50.944Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-e1d2ecd0-ac2c-4bca-b209-5867b0fa624e-2a57e7f1.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "AIMRAN Library",
+    "summary": {
+      "en_US": "AIMRAN Library is a directory of animated UI components in HTML, CSS, and React, including buttons, loaders, toggles, backgrounds, and more. Browse visual examples to find patterns for interfaces and motion design.",
+      "zh_TW": "AIMRAN Library 是收錄 HTML、CSS 與 React 動態 UI 元件的目錄，涵蓋按鈕、載入動畫、開關及背景等類型。可瀏覽視覺範例，尋找介面與動態設計模式。"
+    },
+    "categories": [
+      "websites",
+      "ui-frameworks",
+      "ux-design"
+    ],
+    "tags": [
+      "ui-components",
+      "interactive-ui",
+      "motion-design",
+      "html-css",
+      "react",
+      "design-inspiration"
+    ],
+    "observations": {
+      "en_US": [
+        "The catalog groups examples into categories including 404, Liquid Glass, Loaders, Buttons, Filters, Checkboxes, Toggles, Backgrounds, and Microinteractions.",
+        "The page describes components in HTML and CSS, with some examples labeled React + Motion.",
+        "Visible cards include an Aurora border button, a pricing card with spotlight, glass payment method cards, and an animated headline.",
+        "The screenshot shows a light interface with a search bar, category links with item counts, and a four-column grid of large component previews.",
+        "Cards include Copy and Prompt controls; these actions have not been tested."
+      ],
+      "zh_TW": [
+        "目錄將範例分為 404、Liquid Glass、Loaders、Buttons、Filters、Checkboxes、Toggles、Backgrounds 與 Microinteractions 等類別。",
+        "頁面標示元件使用 HTML 與 CSS，部分範例則標示 React + Motion。",
+        "截圖可見 Aurora 邊框按鈕、聚光效果價格卡、玻璃質感付款方式卡片，以及動態標題等範例。",
+        "畫面採明亮介面，包含搜尋欄、附項目數量的分類連結，以及四欄大型元件預覽網格。",
+        "卡片提供 Copy 與 Prompt 控制項；尚未測試這些操作。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The page and title advertise 1,026 components; this count is publisher-provided and was not independently verified.",
+        "The site describes the library as free, but licensing terms for individual components and linked resources have not been reviewed.",
+        "The catalog says components can be copied and prompts viewed; these actions and the components themselves have not been tested."
+      ],
+      "zh_TW": [
+        "頁面與標題宣稱收錄 1,026 個元件；此數量由網站提供，未經獨立查證。",
+        "網站稱資源庫免費，但尚未查閱個別元件及連結資源的授權條款。",
+        "目錄提供複製元件與查看提示詞的控制項；尚未測試這些操作或元件本身。"
+      ]
+    },
+    "evidence": [
+      "AIMRAN Library: 1026 free animated UI components in HTML, CSS & React",
+      "Free animated UI components in HTML, CSS and React",
+      "All1026",
+      "Aurora border button",
+      "Dark dock with floating labels",
+      "Glass music player"
+    ],
+    "id": "reference-445a4cbd-dfae-48d6-9543-f27b0f8ec3e1",
+    "url": "https://library.aimran.es/",
+    "capturedAt": "2026-11-30T13:20:05.091Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-445a4cbd-dfae-48d6-9543-f27b0f8ec3e1-da4dac7e.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "PulsoIcon — Animated Icon Package",
+    "summary": {
+      "en_US": "PulsoIcon is an open-source animated icon package for web frameworks, Android, and Apple platforms. It offers thousands of icons with individually written motion, including icons based on established icon sets and additional drawn icons and brand marks.",
+      "zh_TW": "PulsoIcon 是開源動態圖示套件，支援多種網頁框架、Android 與 Apple 平台。它提供數千個各自設計動態效果的圖示，包含以既有圖示集為基礎的圖示，以及額外繪製的圖示與品牌標誌。"
+    },
+    "categories": [
+      "assets",
+      "ui-frameworks",
+      "websites"
+    ],
+    "tags": [
+      "animated-icons",
+      "react-icons",
+      "icon-library",
+      "motion-design",
+      "cross-platform"
+    ],
+    "observations": {
+      "en_US": [
+        "The README describes 9,955 animated icons for React, Vue, Svelte, Solid, Preact, Angular, Astro, Jetpack Compose, and SwiftUI, among other platform-specific packages.",
+        "It says each icon has motion written for that icon, with hover or focus triggers on the web and reduced-motion support.",
+        "The package documentation describes shared props such as size, color, stroke width, solid fill, and animation controls.",
+        "The repository page shows a conventional GitHub layout with a file and folder listing, README content below, and repository details in a right sidebar.",
+        "The README describes PulsoIcon as a drop-in React replacement for lucide-react and says the web packages use individual modules so bundlers can remove unused icons."
+      ],
+      "zh_TW": [
+        "README 說明提供 9,955 個動態圖示，支援 React、Vue、Svelte、Solid、Preact、Angular、Astro、Jetpack Compose、SwiftUI 等平台套件。",
+        "頁面表示每個圖示都有專屬動態效果；網頁版可由滑鼠懸停或焦點觸發，並支援減少動態效果設定。",
+        "套件文件說明共用屬性包括尺寸、顏色、線條粗細、實心填色及動畫控制。",
+        "儲存庫頁面採標準 GitHub 版面，檔案與資料夾清單在上方，README 內容位於下方，右側欄顯示儲存庫資訊。",
+        "README 將 PulsoIcon 描述為 lucide-react 的 React 替代套件，並表示網頁套件採用個別模組，讓打包工具可移除未使用的圖示。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "Icon totals, platform support, behavior, and package claims are described by the repository and have not been independently tested.",
+        "The README identifies the project as ISC-licensed and discusses notices and source attribution for icon sets it incorporates; review the repository's license and relevant source comments before reuse.",
+        "Brand logos are trademarks of their owners; the README advises following each brand's guidelines and notes that their use does not imply endorsement."
+      ],
+      "zh_TW": [
+        "圖示數量、平台支援、行為及套件特性均依據儲存庫說明，尚未獨立測試。",
+        "README 說明專案採 ISC 授權，並提及所納入圖示集的授權聲明與來源標註要求；重用前請查閱儲存庫授權及相關來源註記。",
+        "品牌標誌為其所有者的商標；README 建議遵循各品牌規範，並指出使用不代表品牌背書。"
+      ]
+    },
+    "evidence": [
+      "9955 animated icons. Every one has its own motion.",
+      "For React, Vue, Svelte, Solid, Preact, Angular, Astro, Jetpack Compose and SwiftUI.",
+      "PulsoIcon gives every icon a motion written for that icon, not one effect stamped on all of them.",
+      "Respects reduced motion: nothing moves when the system asks for less motion.",
+      "PulsoIcon is open source under the ISC license © CityPulso."
+    ],
+    "id": "reference-d488c492-e203-4187-823f-8834d412bc72",
+    "url": "https://github.com/CityPulso/PulsoIcon-Package",
+    "capturedAt": "2026-11-30T13:20:01.981Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-d488c492-e203-4187-823f-8834d412bc72-4cbb44ce.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "SVG 動畫圖鑑",
+    "summary": {
+      "en_US": "SVG 動畫圖鑑 is a catalog of 101 original wide-format animated SVG scenes, with previews and downloadable single-file HTML versions. Its scene descriptions, style and region browsing, and copyable prompts offer inspiration and starting points for adapting or creating animated web illustrations.",
+      "zh_TW": "SVG 動畫圖鑑收錄 101 組原創寬幅 SVG 場景動畫，提供預覽及可下載的單檔 HTML 版本。場景說明、風格與地區分類，以及可複製的 Prompt，適合尋找靈感或改編、創作網頁動畫插畫。"
+    },
+    "categories": [
+      "websites",
+      "assets",
+      "creative-tools"
+    ],
+    "tags": [
+      "svg-animation",
+      "animated-illustrations",
+      "web-design",
+      "ai-prompts",
+      "scene-library",
+      "single-file-html"
+    ],
+    "observations": {
+      "en_US": [
+        "The catalog presents 101 scenes, with filters described for region, type, style, day/night, and featured scenes; these interactions were not tested.",
+        "Scenes are presented as wide-format animated illustrations, with examples spanning places, landmarks, events, nature, and imagined settings.",
+        "The page describes downloadable single-file HTML options: an illustration-only version and a full version with day/night controls and interaction notes.",
+        "The page says scenes use SVG and native JavaScript, with day/night cycles, ambient motion, and clickable elements.",
+        "A copyable prompt option is described for adapting a scene idea in the visitor's own Claude account; the site says it does not store API keys.",
+        "The screenshot shows a dark lunar landscape featured hero with large white Chinese title text and a scene timeline; the light section below introduces the catalog.",
+        "The page describes a Claude Skill download with a scene skeleton and guidance for producing similar work."
+      ],
+      "zh_TW": [
+        "目錄列出 101 組場景，並說明可依地區、類型、風格、日夜及作者精選瀏覽；尚未測試這些互動。",
+        "場景以寬幅動畫插畫呈現，題材包括地點、地標、節慶、自然與想像場景。",
+        "頁面說明可下載單檔 HTML，提供純插畫版及含日夜控制與互動說明的完整版。",
+        "頁面表示場景使用 SVG 與原生 JavaScript，具有日夜循環、環境動態及可點擊元素。",
+        "頁面提供複製 Prompt 的方式，可在訪客自己的 Claude 帳號中改編場景；網站表示不會儲存金鑰。",
+        "截圖呈現深色月球地景的精選主視覺，搭配大型白色中文標題與場景時間軸；下方淺色區塊開始介紹圖鑑。",
+        "頁面也提供 Claude Skill 下載，介紹製作方式並附場景骨架。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The scene count, technical descriptions, and feature claims are publisher-provided and have not been independently verified.",
+        "Downloads, prompts, the Claude Skill, and scene interactions were not tested.",
+        "The page states that code is MIT licensed and scene imagery/design is CC BY 4.0 with attribution; review the applicable terms before reuse."
+      ],
+      "zh_TW": [
+        "場景數量、技術說明及功能說法均由網站提供，尚未獨立查證。",
+        "尚未測試下載、Prompt、Claude Skill 或場景互動。",
+        "頁面表示程式碼採 MIT 授權，場景圖像與設計採 CC BY 4.0 並須標註來源；重用前請查閱適用條款。"
+      ]
+    },
+    "evidence": [
+      "SVG 動畫圖鑑",
+      "原創寬幅 SVG 場景動畫圖鑑：每組都有日夜循環、環境動態與點擊互動，可免費下載 HTML，也能複製 Prompt 用自己的 Claude 重做。由作者構想指導、Claude 製作。",
+      "每一組都是單一 HTML 檔，純 SVG 加原生 JavaScript，有日夜循環、風雨雲煙和可以點的小互動。",
+      "場景\n101／101",
+      "用 Prompt 做自己的版本",
+      "程式碼｜MIT",
+      "圖像與場景設計｜CC BY 4.0"
+    ],
+    "id": "reference-773af1fd-639e-4107-adfe-614025b87003",
+    "url": "https://svg-scene-atlas.pages.dev/",
+    "capturedAt": "2026-11-30T13:26:30.903Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-773af1fd-639e-4107-adfe-614025b87003-50abb71c.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "Jiro Build — AI Website Design Prompt Library",
+    "summary": {
+      "en_US": "Jiro Build is a library of website templates and components paired with prompts for AI builders. Browse designs, copy a prompt, and use it to guide an AI tool in building a page; the site also presents a separate website builder and MCP connection.",
+      "zh_TW": "Jiro Build 提供搭配 AI 建站工具提示詞的網站範本與元件庫。可瀏覽設計、複製提示詞，交由 AI 工具建置頁面；網站也介紹獨立的建站工具與 MCP 連線功能。"
+    },
+    "categories": [
+      "websites",
+      "ux-design",
+      "assets"
+    ],
+    "tags": [
+      "ai-prompts",
+      "website-templates",
+      "web-design",
+      "design-inspiration",
+      "ui-components"
+    ],
+    "observations": {
+      "en_US": [
+        "The page presents templates and components as prompts to copy into AI builders, and lists Claude, Codex, Lovable, Cursor, and others as compatible tools.",
+        "The captured page states there are 1,582+ templates and components and describes weekly additions; these are publisher-provided claims.",
+        "Visible template previews include dance, gelato, and travel sites, with category labels such as Health & Wellness, Food & Drink, and Travel & Hospitality.",
+        "The screenshot uses a dark background with a large rounded hero panel, oversized white headline, purple call-to-action button, and a prominent sale card.",
+        "Below the hero, the screenshot shows Featured, Newest, and Free controls and a four-column row of template preview cards.",
+        "The page describes a Jiro MCP Server for connecting the library to AI tools, and a Jiro Builder with chat-based editing and publishing options."
+      ],
+      "zh_TW": [
+        "頁面將範本與元件以提示詞形式提供，供使用者複製至 AI 建站工具，並列出 Claude、Codex、Lovable、Cursor 等工具。",
+        "擷取頁面稱有 1,582 多個範本與元件，並表示每週新增；此為網站提供的說法。",
+        "畫面可見舞蹈、冰淇淋及旅遊網站範本預覽，並標示 Health & Wellness、Food & Drink、Travel & Hospitality 等分類。",
+        "截圖採深色背景，主視覺為大型圓角面板、超大白色標題、紫色行動按鈕及醒目的促銷卡片。",
+        "主視覺下方可見 Featured、Newest、Free 控制項，以及一排四欄的範本預覽卡片。",
+        "頁面介紹可連接 AI 工具的 Jiro MCP Server，以及提供聊天編輯與發布選項的 Jiro Builder。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The screenshot displays a Black Friday promotion and lifetime-access pricing; prices, availability, and promotional terms are publisher-provided and may change.",
+        "Template and component counts, compatibility, and feature claims are publisher-provided and have not been independently verified.",
+        "The page describes copying prompts, MCP access, and builder features; these interactions and resulting output have not been tested.",
+        "Licensing terms for individual templates, components, and linked resources have not been reviewed."
+      ],
+      "zh_TW": [
+        "截圖顯示 Black Friday 促銷與終身使用價格；價格、供應情況及促銷條件由網站提供，可能變動。",
+        "範本與元件數量、相容性及功能說明均為網站提供，尚未獨立查證。",
+        "頁面介紹複製提示詞、MCP 存取及建站工具功能；尚未測試這些操作或其生成成果。",
+        "尚未查閱個別範本、元件及連結資源的授權條款。"
+      ]
+    },
+    "evidence": [
+      "Your Professional Website\nLive in Minutes",
+      "Pick a design → Copy prompt → Paste into your AI Builder → & done",
+      "1582+ modern, animated sections and templates",
+      "Every design is a ready-made prompt. Copy and paste it into Claude, Codex, Lovable, Cursor or\nany AI builder, and your AI builds that exact page, animations included.",
+      "Your Jiro library,\ninside every AI tool."
+    ],
+    "id": "reference-e96f4712-6900-455e-980d-2f4068fe0f8e",
+    "url": "https://jiro.build/",
+    "capturedAt": "2026-11-30T13:30:40.224Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-e96f4712-6900-455e-980d-2f4068fe0f8e-3bb13997.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "mesh3d — Three.js & WebGL Website Inspiration",
+    "summary": {
+      "en_US": "mesh3d is a curated gallery of interactive, real-time Three.js and WebGL websites, with featured work from creators and studios. Browse visual examples for 3D web inspiration and explore maker profiles and weekly selections.",
+      "zh_TW": "mesh3d 是精選的互動式即時 Three.js 與 WebGL 網站作品集，展示創作者及工作室的作品。可瀏覽 3D 網頁設計案例，並探索創作者檔案與每週精選。"
+    },
+    "categories": [
+      "websites",
+      "ux-design"
+    ],
+    "tags": [
+      "design-inspiration",
+      "web-design",
+      "webgl",
+      "three-js",
+      "interactive-design",
+      "design-directory"
+    ],
+    "observations": {
+      "en_US": [
+        "The site presents a curated showcase of interactive, real-time Three.js experiences and WebGL work.",
+        "The homepage highlights selected and featured sites, latest additions, and maker profiles.",
+        "The screenshot shows a dark, spacious layout with a large centered headline, bright lime calls to action, and image previews arranged below the introduction.",
+        "The captured text lists 706 experiences and 380 makers; these counts are publisher-provided.",
+        "The site offers a weekly newsletter and describes submissions as free, with editors reviewing entries."
+      ],
+      "zh_TW": [
+        "網站展示精選的互動式即時 Three.js 體驗與 WebGL 作品。",
+        "首頁呈現編輯精選與特色網站、最新新增項目及創作者檔案。",
+        "截圖採用寬敞的深色版面，中央配置大型標題與亮黃綠色行動按鈕，介紹下方排列網站預覽圖。",
+        "擷取文字列出 706 個體驗與 380 位創作者；這些數量由網站提供。",
+        "網站提供每週電子報，並表示投稿免費且會由編輯審核。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The experience and maker counts and editorial selection descriptions are publisher-provided.",
+        "Submission review, newsletter signup, and links to featured projects were not tested.",
+        "Licensing terms for the showcased third-party websites and work have not been reviewed."
+      ],
+      "zh_TW": [
+        "體驗與創作者數量，以及編輯精選相關說明，皆由網站提供。",
+        "尚未測試投稿審核、電子報註冊或特色作品連結。",
+        "尚未查閱展示之第三方網站與作品的授權條款。"
+      ]
+    },
+    "evidence": [
+      "A curated showcase of interactive, real-time Three.js experiences",
+      "A curated showcase of interactive, real-time Three.js experiences",
+      "706\nExperiences",
+      "380\nMakers",
+      "Submissions are free. Editors review every site, and accepted entries are featured across the gallery, weekly newsletter, and our social channels."
+    ],
+    "id": "reference-f6737020-d030-4eba-ab3f-00baff47100e",
+    "url": "https://mesh3d.gallery/",
+    "capturedAt": "2026-11-30T13:31:22.912Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/reference-f6737020-d030-4eba-ab3f-00baff47100e-b4a819a1.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "openai/gpt-6-luna",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "Animate UI",
+    "summary": {
+      "en_US": "Animated drop-in primitives for Radix UI, Base UI and React Aria. Add motion to your React components by swapping the import, keeping your styles and API.",
+      "zh_TW": "適用於 Radix UI、Base UI 與 React Aria 的動畫基礎元件。只要替換匯入來源，就能為 React 元件加上動態效果，同時保留原有樣式與 API。"
+    },
+    "categories": [
+      "ui-frameworks"
+    ],
+    "tags": [
+      "react",
+      "ui-components",
+      "animation",
+      "animated-icons",
+      "shadcn"
+    ],
+    "observations": {
+      "en_US": [
+        "The site describes a one-command CLI install, with npm, pnpm, yarn and bun options.",
+        "The page lists demos such as switches, tabs, accordions, toasts and sliding numbers.",
+        "The site offers an agent skill for adding motion by describing it in plain words.",
+        "The screenshot shows a spacious, centered, black-on-white layout with a React/Vue switch and a copyable command field."
+      ],
+      "zh_TW": [
+        "網站說明可用一行 CLI 指令安裝，提供 npm、pnpm、yarn 與 bun 選項。",
+        "頁面列出開關、分頁、手風琴、提示訊息與滑動數字等示範。",
+        "網站提供代理技能，讓使用者以白話描述所需的動態效果。",
+        "截圖呈現寬鬆、置中的白底黑字版面，並有 React/Vue 切換與可複製的指令欄位。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "Components, installation and the agent skill were not tested.",
+        "The page says the source code is on GitHub; the license terms were not reviewed."
+      ],
+      "zh_TW": [
+        "尚未測試元件、安裝流程與代理技能。",
+        "頁面表示原始碼放在 GitHub；尚未查閱授權條款。"
+      ]
+    },
+    "evidence": [
+      "Drop-in animated primitives for Radix UI, Base UI and React Aria. Swap the import, keep your components, your styles and your API.",
+      "npx @animate-ui/cli@latest animate all",
+      "Built by Skyleen. The source code is available on GitHub."
+    ],
+    "id": "animate-ui-com-a78306cd01-18df5108",
+    "url": "https://animate-ui.com/",
+    "capturedAt": "2026-12-03T07:33:11.287Z",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "/screenshots/animate-ui-com-a78306cd01-18df5108.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "claude-sonnet-5-5",
+    "summaryStatus": "complete"
+  }
+]

@@ -1,0 +1,21 @@
+export const categories = ["websites", "ui-frameworks", "ux-design", "fonts", "assets", "creative-tools"] as const;
+export type Category = (typeof categories)[number];
+export type LocalizedText = { en_US: string; zh_TW: string };
+export type LocalizedList = { en_US: string[]; zh_TW: string[] };
+export type Reference = {
+  id: string;
+  name: string;
+  url: string;
+  capturedAt: string;
+  captureMethod: "chrome-rendered" | "http-html";
+  screenshot: string | null;
+  screenshotStatus: "captured" | "pending-permission" | "failed";
+  summary: LocalizedText;
+  categories: Category[];
+  tags: string[];
+  observations: LocalizedList;
+  caveats: LocalizedList;
+  evidence: string[];
+  summaryModel: string;
+  summaryStatus: "complete" | "reviewed-partial";
+};
