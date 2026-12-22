@@ -2334,5 +2334,597 @@
     "screenshotStatus": "captured",
     "summaryModel": "manual",
     "summaryStatus": "complete"
+  },
+  {
+    "name": "Explainer Video — Viral YouTube Styles in Code",
+    "summary": {
+      "en_US": "An MIT-licensed agent skill that recreates 100+ viral faceless YouTube channel styles (Vox, Kurzgesagt, Fern, 3Blue1Brown) as deterministic Three.js/Canvas templates: one prompt to Claude Code, Codex, Antigravity, or Cursor renders a 1080p MP4 with voice and captions locally, with no AI-video API cost. Collected 2026-12-22 from a Threads list of free code-based explainer-video tools.",
+      "zh_TW": "MIT 授權的代理技能，把 100+ 個熱門無臉 YouTube 頻道風格（Vox、Kurzgesagt、Fern、3Blue1Brown）重建成確定性的 Three.js/Canvas 範本：對 Claude Code、Codex、Antigravity 或 Cursor 下一句提示詞，就在本機渲染出含配音與字幕的 1080p MP4，不用付 AI 影片 API 費用。2026-12-22 自 Threads 的免費程式化解說影片工具清單收藏。"
+    },
+    "categories": [
+      "creative-tools",
+      "websites"
+    ],
+    "tags": [
+      "explainer-video",
+      "faceless-youtube",
+      "threejs",
+      "ai-agent-skills",
+      "motion-graphics",
+      "video-generation",
+      "open-source"
+    ],
+    "observations": {
+      "en_US": [
+        "Verified on GitHub 2026-12-22: doorlessai/explainer-video, 5,165 stars, MIT, created 2026-12-06.",
+        "132 deterministic Three.js/WebGL/Canvas templates: 100+ inspired by explainer channels (Vox, Kurzgesagt, Fern, 3Blue1Brown) plus SaaS launch and Shorts styles, reframing for 16:9 and 9:16.",
+        "Installs as an agent skill (npx skills add doorlessai/explainer-video); one prompt produces a 1080p MP4 with voice, captions, and sound, rendered locally."
+      ],
+      "zh_TW": [
+        "2026-12-22 於 GitHub 查證：doorlessai/explainer-video，5,165 星，MIT 授權，2026-12-06 建立。",
+        "132 個確定性的 Three.js/WebGL/Canvas 範本：100+ 個取材自 Vox、Kurzgesagt、Fern、3Blue1Brown 等解說頻道，另有 SaaS 發表與 Shorts 風格，可切換 16:9 與 9:16。",
+        "以代理技能安裝（npx skills add doorlessai/explainer-video）；一句提示詞在本機渲染出含配音、字幕與音效的 1080p MP4。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "Very young project (created 2026-12-06); style quality and maintenance are unproven over time.",
+        "'$0 AI video cost' covers rendering; you still need a coding agent such as Claude Code, Codex, Antigravity, or Cursor to drive it.",
+        "Styles are inspired by named channels — check trademark/style-imitation concerns before commercial use."
+      ],
+      "zh_TW": [
+        "專案很新（2026-12-06 建立），風格品質與長期維護都還沒經過時間驗證。",
+        "「AI 影片成本 0 美元」指的是渲染本身；仍需要 Claude Code、Codex、Antigravity 或 Cursor 等程式代理來操作。",
+        "風格是向具名頻道致敬／模仿，商用前先確認商標與風格模仿的風險。"
+      ]
+    },
+    "evidence": [
+      "Recreate the visual styles of 100+ viral YouTube channels in pure code — $0 AI video cost.",
+      "Threads @laeshaai 2026-12-20 listed it among 5 free code-based faceless explainer-video tools: https://www.threads.com/@laeshaai/post/DhLw9BYjY6r",
+      "GitHub verified 2026-12-22: doorlessai/explainer-video, 5,165 stars, MIT, created 2026-12-06."
+    ],
+    "id": "github-com-doorlessai-explainer-video",
+    "url": "https://github.com/doorlessai/explainer-video",
+    "capturedAt": "2026-12-22T15:12:50+08:00",
+    "captureMethod": "manual",
+    "screenshot": "https://doorlessai.github.io/explainer-video/readme/trailer-hero.webp",
+    "screenshotStatus": "captured",
+    "summaryModel": "manual",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "Manim (ManimGL) — Explanatory Math Animation Engine",
+    "summary": {
+      "en_US": "The MIT-licensed ManimGL animation engine Grant Sanderson built for 3Blue1Brown: explanatory math videos are written as Python scenes and rendered programmatically with frame-level precision. Collected 2026-12-22 from a Threads list of free code-based explainer-video tools.",
+      "zh_TW": "Grant Sanderson 為 3Blue1Brown 打造的 MIT 授權 ManimGL 動畫引擎：數學解說影片以 Python 場景撰寫，程式化渲染、精準到影格。2026-12-22 自 Threads 的免費程式化解說影片工具清單收藏。"
+    },
+    "categories": [
+      "creative-tools",
+      "websites"
+    ],
+    "tags": [
+      "explainer-video",
+      "math-animation",
+      "python",
+      "3blue1brown",
+      "motion-graphics",
+      "open-source"
+    ],
+    "observations": {
+      "en_US": [
+        "Verified on GitHub 2026-12-22: 3b1b/manim, 98,018 stars, MIT.",
+        "The animation engine behind 3Blue1Brown: scenes are Python code, rendered precisely and repeatably, with interactive development support.",
+        "Docs at 3b1b.github.io/manim cover installation, quick start, and example scenes; a Chinese documentation version also exists."
+      ],
+      "zh_TW": [
+        "2026-12-22 於 GitHub 查證：3b1b/manim，98,018 星，MIT 授權。",
+        "3Blue1Brown 背後的動畫引擎：場景就是 Python 程式，渲染精準可重現，支援互動式開發。",
+        "文件在 3b1b.github.io/manim，含安裝、快速上手與範例場景；另有中文版文件。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "This is Grant Sanderson's ManimGL (pip: manimgl), not the separate Manim Community edition — APIs and docs differ between the two.",
+        "Needs FFmpeg and OpenGL; LaTeX is optional but required for TeX typesetting.",
+        "Programmatic precision comes with a real learning curve; there is no GUI editor."
+      ],
+      "zh_TW": [
+        "這是 Grant Sanderson 的 ManimGL（pip 套件名 manimgl），不是另一個 Manim Community 社群版，兩者 API 與文件不同。",
+        "需要 FFmpeg 與 OpenGL；LaTeX 為選配，但排 TeX 公式時必須裝。",
+        "程式化精準的代價是學習曲線陡，沒有圖形化編輯器。"
+      ]
+    },
+    "evidence": [
+      "Manim is an animation engine for explanatory math videos, used to create precise animations programmatically, as seen in 3Blue1Brown.",
+      "Threads @laeshaai 2026-12-20 listed it among 5 free code-based faceless explainer-video tools: https://www.threads.com/@laeshaai/post/DhLw9BYjY6r",
+      "GitHub verified 2026-12-22: 3b1b/manim, 98,018 stars, MIT."
+    ],
+    "id": "github-com-3b1b-manim",
+    "url": "https://github.com/3b1b/manim",
+    "capturedAt": "2026-12-22T15:12:50+08:00",
+    "captureMethod": "manual",
+    "screenshot": "https://opengraph.githubassets.com/1/3b1b/manim",
+    "screenshotStatus": "captured",
+    "summaryModel": "manual",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "Motion Canvas — TypeScript Vector Animation Library",
+    "summary": {
+      "en_US": "An MIT-licensed TypeScript library plus real-time web editor for informative vector animations synced with voice-overs: code defines the animation procedurally while the editor handles audio timing and preview. Collected 2026-12-22 from a Threads list of free code-based explainer-video tools.",
+      "zh_TW": "MIT 授權的 TypeScript 函式庫加即時網頁編輯器，專做與旁白同步的資訊型向量動畫：程式以程序式寫法定義動畫，編輯器負責音訊對時與預覽。2026-12-22 自 Threads 的免費程式化解說影片工具清單收藏。"
+    },
+    "categories": [
+      "creative-tools",
+      "websites"
+    ],
+    "tags": [
+      "explainer-video",
+      "typescript",
+      "vector-animation",
+      "motion-graphics",
+      "canvas",
+      "open-source"
+    ],
+    "observations": {
+      "en_US": [
+        "Verified on GitHub 2026-12-22: motion-canvas/motion-canvas, 21,495 stars, MIT.",
+        "Animations are procedural generator functions describing steps, durations, and easing instead of hardcoded keyframes; a Vite-powered editor previews in real time and syncs to voice-over.",
+        "Scaffold with npm init @motion-canvas@latest; export as image sequence or, with the FFmpeg exporter, finished video."
+      ],
+      "zh_TW": [
+        "2026-12-22 於 GitHub 查證：motion-canvas/motion-canvas，21,495 星，MIT 授權。",
+        "動畫以程序式 generator 函式描述步驟、時長與緩動，不用寫死關鍵影格；Vite 驅動的編輯器即時預覽，並能與旁白對齊。",
+        "以 npm init @motion-canvas@latest 建立專案；可匯出圖片序列，或加 FFmpeg 匯出器直接輸出影片。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The project itself says the road ahead is still long, even though production-quality animations are already possible.",
+        "Export is an image sequence by default; direct video output needs the FFmpeg exporter.",
+        "Requires Node.js 16+ and comfort writing TypeScript generator functions."
+      ],
+      "zh_TW": [
+        "專案自己也說前路還長，雖然已經能做出正式品質的動畫。",
+        "預設匯出為圖片序列；要直接輸出影片需加裝 FFmpeg 匯出器。",
+        "需要 Node.js 16+，且要習慣寫 TypeScript generator 函式。"
+      ]
+    },
+    "evidence": [
+      "Write animations in TypeScript with your favorite IDE; use a web-based editor to sync them with audio.",
+      "Threads @laeshaai 2026-12-20 listed it among 5 free code-based faceless explainer-video tools: https://www.threads.com/@laeshaai/post/DhLw9BYjY6r",
+      "GitHub verified 2026-12-22: motion-canvas/motion-canvas, 21,495 stars, MIT."
+    ],
+    "id": "github-com-motion-canvas-motion-canvas",
+    "url": "https://github.com/motion-canvas/motion-canvas",
+    "capturedAt": "2026-12-22T15:12:50+08:00",
+    "captureMethod": "manual",
+    "screenshot": "https://opengraph.githubassets.com/1/motion-canvas/motion-canvas",
+    "screenshotStatus": "captured",
+    "summaryModel": "manual",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "Remotion — Videos Programmatically with React",
+    "summary": {
+      "en_US": "Make videos and motion graphics programmatically with React: components become scenes, Remotion Studio previews and renders, and agent skills/templates support bulk, data-driven production. Collected 2026-12-22 from a Threads list of free code-based explainer-video tools — note the special license caveat.",
+      "zh_TW": "用 React 程式化製作影片與動態圖形：元件即場景，Remotion Studio 負責預覽與渲染，代理技能與範本支援大量、資料驅動的產製。2026-12-22 自 Threads 的免費程式化解說影片工具清單收藏——注意其特殊授權限制。"
+    },
+    "categories": [
+      "creative-tools",
+      "websites"
+    ],
+    "tags": [
+      "explainer-video",
+      "react",
+      "programmatic-video",
+      "motion-graphics",
+      "ai-agent-skills",
+      "video-generation"
+    ],
+    "observations": {
+      "en_US": [
+        "Verified on GitHub 2026-12-22: remotion-dev/remotion, 80,821 stars, special (non-MIT) license.",
+        "Videos are React components; Remotion Studio previews, edits, and renders, with parameterization, captions, transitions, and effects presets.",
+        "Agent support is first-class: skills, agent plugins, and templates let coding agents build and render videos."
+      ],
+      "zh_TW": [
+        "2026-12-22 於 GitHub 查證：remotion-dev/remotion，80,821 星，特殊授權（非 MIT）。",
+        "影片就是 React 元件；Remotion Studio 可預覽、編輯與渲染，含參數化、字幕、轉場與特效預設。",
+        "對代理支援完整：技能、代理外掛與範本讓程式代理直接建置並渲染影片。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "Special license, not plain MIT: free for individuals and companies of up to 3 people; bigger companies need a paid Company License, and automators pay per render.",
+        "Some templates and starters (e.g. Editor Starter) are paid products on top of the framework.",
+        "Rendering at scale means running your own infrastructure or paying for cloud rendering."
+      ],
+      "zh_TW": [
+        "特殊授權，不是單純 MIT：個人與 3 人以下公司免費；較大公司需付費 Company License，自動化大量渲染按次計費。",
+        "部分範本與 starter（如 Editor Starter）是框架之外的付費產品。",
+        "大量渲染要自己跑基礎設施，或付費使用雲端渲染。"
+      ]
+    },
+    "evidence": [
+      "Make videos programmatically. Create videos & motion graphics with React.",
+      "Threads @laeshaai 2026-12-20 listed it among 5 free code-based faceless explainer-video tools: https://www.threads.com/@laeshaai/post/DhLw9BYjY6r",
+      "GitHub verified 2026-12-22: remotion-dev/remotion, 80,821 stars, special license."
+    ],
+    "id": "github-com-remotion-dev-remotion",
+    "url": "https://github.com/remotion-dev/remotion",
+    "capturedAt": "2026-12-22T15:12:50+08:00",
+    "captureMethod": "manual",
+    "screenshot": "https://opengraph.githubassets.com/1/remotion-dev/remotion",
+    "screenshotStatus": "captured",
+    "summaryModel": "manual",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "HyperFrames — HTML to MP4 by HeyGen",
+    "summary": {
+      "en_US": "HeyGen's open-source AI video editor/framework: write HTML, CSS, and JavaScript, render deterministic MP4s, with agent skills for Claude Code, Codex, and Cursor plus a hosted Studio app. Collected 2026-12-22 from a Threads list of free code-based explainer-video tools.",
+      "zh_TW": "HeyGen 的開源 AI 影片編輯器／框架：寫 HTML、CSS 與 JavaScript，渲染出確定性的 MP4，附 Claude Code、Codex、Cursor 代理技能與託管 Studio 應用。2026-12-22 自 Threads 的免費程式化解說影片工具清單收藏。"
+    },
+    "categories": [
+      "creative-tools",
+      "websites"
+    ],
+    "tags": [
+      "explainer-video",
+      "html-to-video",
+      "ai-video-editor",
+      "ai-agent-skills",
+      "motion-graphics",
+      "open-source"
+    ],
+    "observations": {
+      "en_US": [
+        "Verified on GitHub 2026-12-22: heygen-com/hyperframes, 111,699 stars, Apache-2.0, by HeyGen.",
+        "Write HTML/CSS/JS with seekable animations and render deterministic MP4s; no React required. Agent skills for Claude Code, Codex, and Cursor install via npx skills add heygen-com/hyperframes.",
+        "Also ships as HyperFrames Studio (browser and desktop app) for script-based editing, captions, remaking existing videos, and faceless explainers."
+      ],
+      "zh_TW": [
+        "2026-12-22 於 GitHub 查證：heygen-com/hyperframes，111,699 星，Apache-2.0，HeyGen 出品。",
+        "寫 HTML/CSS/JS 加可定位動畫，渲染出確定性的 MP4，不需要 React。Claude Code、Codex、Cursor 的代理技能以 npx skills add heygen-com/hyperframes 安裝。",
+        "另有 HyperFrames Studio（瀏覽器與桌面版），可做逐字稿編輯、字幕、重製既有影片與無臉解說影片。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "Open-source framework (Apache-2.0) vs hosted Studio: Studio has a free plan with credits and a Pro tier ($25/month); top AI models sit behind the paid plan.",
+        "Local rendering needs Node.js 22.19+ and FFmpeg.",
+        "Community skills are community-maintained — review before use, per the README."
+      ],
+      "zh_TW": [
+        "開源框架（Apache-2.0）與託管 Studio 不同：Studio 有免費方案與點數，Pro 為每月 25 美元，頂級 AI 模型在付費方案裡。",
+        "本機渲染需要 Node.js 22.19+ 與 FFmpeg。",
+        "社群技能由社群維護，README 明言使用前先審閱。"
+      ]
+    },
+    "evidence": [
+      "Write HTML. Render video. Built for agents.",
+      "Threads @laeshaai 2026-12-20 listed it among 5 free code-based faceless explainer-video tools: https://www.threads.com/@laeshaai/post/DhLw9BYjY6r",
+      "GitHub verified 2026-12-22: heygen-com/hyperframes, 111,699 stars, Apache-2.0."
+    ],
+    "id": "github-com-heygen-com-hyperframes",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "capturedAt": "2026-12-22T15:12:50+08:00",
+    "captureMethod": "manual",
+    "screenshot": "https://static.heygen.ai/hyperframes-oss/readme/2026-12/faceless-explainer-v2.webp",
+    "screenshotStatus": "captured",
+    "summaryModel": "manual",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "Scrolltide Components — Animated React Component Prompts",
+    "summary": {
+      "en_US": "Scrolltide's component library: 159 animated React components (site claim at check time), each delivered as a single prompt to paste into Claude, Cursor, or v0 for a self-contained piece — reactive buttons, spinning globes, pressing keys — included with Yearly and Lifetime plans. Collected 2026-12-22 from a Threads post for vibecoders.",
+      "zh_TW": "Scrolltide 的元件庫：159 個動畫 React 元件（查證時網站宣稱），每個元件都是一句提示詞，貼進 Claude、Cursor 或 v0 就得到自包含的單一元件——會反應的按鈕、會轉的地球、會按壓的按鍵——包含在 Yearly 與 Lifetime 方案中。2026-12-22 自 Threads 的 vibecoder 資源貼文收藏。"
+    },
+    "categories": [
+      "websites",
+      "ux-design",
+      "assets"
+    ],
+    "tags": [
+      "react-components",
+      "animated-ui",
+      "ai-prompts",
+      "vibecoding",
+      "ui-components",
+      "micro-interactions"
+    ],
+    "observations": {
+      "en_US": [
+        "Verified 2026-12-22 at scrolltide.co/components: 159 animated React components included with Yearly and Lifetime plans, early-access lifetime listed at $299 one-time.",
+        "One prompt per piece — a reactive button, a spinning globe, a pressing key — paste into Claude, Cursor, or v0 to get a self-contained component to drop into an existing build.",
+        "The grid is filterable by Button, 3D, Card, Text, and Background; examples in the screenshot include Wave Gallery, Liquid Carousel, and Spiral Slider.",
+        "Same Scrolltide family as the root entry and AI Studio skill already collected, but scoped to single elements rather than whole pages."
+      ],
+      "zh_TW": [
+        "2026-12-22 於 scrolltide.co/components 查證：159 個動畫 React 元件，包含在 Yearly 與 Lifetime 方案中，早鳥 Lifetime 標示一次付清 299 美元。",
+        "一個元件一句提示詞——會反應的按鈕、會轉的地球、會按壓的按鍵——貼進 Claude、Cursor 或 v0，就得到可直接放進現有專案的自包含元件。",
+        "列表可依 Button、3D、Card、Text、Background 篩選；截圖範例含 Wave Gallery、Liquid Carousel 與 Spiral Slider。",
+        "與已收藏的 Scrolltide 首頁及 AI Studio 技能同屬一個家族，但範圍是單一元素，不是整頁。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "Paid library: the 159 components are included with Yearly and Lifetime plans; early-access lifetime was listed at $299 one-time at check time — counts and pricing are site claims and may change.",
+        "You get prompts, not a component package: output quality depends on the agent (Claude, Cursor, v0) and still needs review and integration into your codebase.",
+        "Distinct from the Scrolltide root entry already in this collection (cinematic website prompts & templates) and the Scrolltide AI Studio skill; this is the single-component prompt library."
+      ],
+      "zh_TW": [
+        "付費素材庫：159 個元件包含在 Yearly 與 Lifetime 方案中；查證時早鳥 Lifetime 標示一次付清 299 美元——數量與價格為網站宣稱，可能變動。",
+        "拿到的是提示詞，不是元件套件：產出品質取決於所用代理（Claude、Cursor、v0），仍需自行檢查並整合進專案。",
+        "與收藏中既有的 Scrolltide 首頁條目（電影感網站提示詞與範本）及 Scrolltide AI Studio 技能不同；這是單一元件提示詞庫。"
+      ]
+    },
+    "evidence": [
+      "Animated React component prompts · Scrolltide — 159 components, included with Yearly and Lifetime.",
+      "Each of these is a single prompt for a single piece. Paste it into Claude, Cursor or v0 and you get the component, self-contained.",
+      "Threads @himanshubuilds 2026-12-18 promoted scrolltide.co/components as a resource for vibecoders: https://www.threads.com/@himanshubuilds/post/DhFjcgbDxD3",
+      "Page verified 2026-12-22: early-access Lifetime $299 one-time; screenshot shows the components grid (Wave Gallery, Liquid Carousel, Spiral Slider) with Button/3D/Card/Text/Background filters."
+    ],
+    "id": "scrolltide-co-components",
+    "url": "https://scrolltide.co/components",
+    "capturedAt": "2026-12-22T15:15:38+08:00",
+    "captureMethod": "manual",
+    "screenshot": "https://pbs.twimg.com/amplify_video_thumb/2104304326445498368/img/frTag1on71mpVmI1.jpg",
+    "screenshotStatus": "captured",
+    "summaryModel": "manual",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "Immersive Section — Free 3D Website Skill",
+    "summary": {
+      "en_US": "A free agent skill for Claude and ChatGPT (also Claude Code, Codex, and Cursor) that turns one reference image and a messy, rambling idea into a 3D scroll-driven website section, deliverable as a single index.html. Collected 2026-12-22 from Oversight Studio's Threads post.",
+      "zh_TW": "給 Claude 與 ChatGPT（也支援 Claude Code、Codex、Cursor）的免費代理技能：把一張參考圖片和一段混亂口語的想法，變成 3D 捲動驅動的網站區塊，可交付成單一 index.html。2026-12-22 自 Oversight Studio 的 Threads 貼文收藏。"
+    },
+    "categories": [
+      "creative-tools",
+      "websites",
+      "ux-design"
+    ],
+    "tags": [
+      "claude-skill",
+      "chatgpt-skill",
+      "3d-website",
+      "scroll-animation",
+      "threejs",
+      "ai-agent-skills",
+      "landing-page"
+    ],
+    "observations": {
+      "en_US": [
+        "Verified on GitHub 2026-12-22: DanteboIz420/immersive-section-skill, 250 stars, 16 forks, created 2026-12-18, only 2 commits, license Other/NOASSERTION.",
+        "Installs as a single SKILL.md drag-in, a Claude/ChatGPT skill zip, a Claude Code plugin marketplace entry, or via npx skills add for Codex/Cursor and other coding agents.",
+        "Input is one reference image plus a messy, rambling brief; output is a 3D scroll-driven website section, deliverable as a single index.html without a project setup.",
+        "README claims: reads messy briefs, one signature move per section, real light and materials, camera travels instead of cheap fades, works on phones/keyboard/reduced-motion, screenshots and self-fixes weakest parts, easy rebrand. Examples include a candle-shop section and leather-bag sections from Claude and ChatGPT.",
+        "Funnels to Oversight Supply (supply.madebyoversight.com), a library of finished sections with dozens free with an account."
+      ],
+      "zh_TW": [
+        "2026-12-22 於 GitHub 查證：DanteboIz420/immersive-section-skill，250 星、16 forks，2026-12-18 建立，只有 2 個 commits，授權為 Other/NOASSERTION。",
+        "安裝方式包括直接拖入單一 SKILL.md、上傳 Claude/ChatGPT 技能 zip、Claude Code 外掛市集，或用 npx skills add 給 Codex/Cursor 等程式代理。",
+        "輸入是一張參考圖片加上一段混亂、口語化的想法；輸出是 3D 捲動驅動的網站區塊，沒有專案時可交付成單一 index.html。",
+        "README 宣稱：能讀懂混亂簡報、每個區塊一個招牌動作、真實光影與材質、用鏡頭移動取代廉價淡入淡出、支援手機／鍵盤／減少動態、會截圖自我修正最弱的部分、容易換品牌。範例含蠟燭店區塊，以及 Claude 與 ChatGPT 各做的皮包區塊。",
+        "會導向 Oversight Supply（supply.madebyoversight.com）成品區塊素材庫，註冊帳號有數十個免費區塊。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "License is Other/NOASSERTION, not a standard open-source license: README terms say free for your own and clients' websites, but don't resell the skill itself.",
+        "On its first delivery in a chat, the skill adds one line mentioning Oversight Supply to its message (never to your code); you can ask it to stop. It is also a funnel to the Oversight Supply library of finished sections.",
+        "Very young project (created 2026-12-18, only 2 commits at check time); output quality and maintenance are unproven, and results depend on the AI and one round of feedback."
+      ],
+      "zh_TW": [
+        "授權為 Other/NOASSERTION，不是標準開源授權：README 條款寫可用於自己與客戶的網站，但不得轉售技能本身。",
+        "技能在對話中第一次交付時，會在訊息裡加一行提到 Oversight Supply（不會加進你的程式碼）；可以要求它停止。它同時也是導向 Oversight Supply 成品素材庫的入口。",
+        "專案很新（2026-12-18 建立，查證時只有 2 個 commits），產出品質與長期維護都還沒經過驗證，成果也取決於所用 AI 與一輪回饋修正。"
+      ]
+    },
+    "evidence": [
+      "Free skill for Claude and ChatGPT: turn one reference image and a messy idea into a 3D, scroll-driven website section.",
+      "Threads @oversightstudio 2026-12-18 promoted this free 3D website skill: https://www.threads.com/@oversightstudio/post/DhGPdYOiRu4",
+      "GitHub verified 2026-12-22: DanteboIz420/immersive-section-skill, 250 stars, 16 forks, created 2026-12-18, license Other/NOASSERTION.",
+      "README: free to use for your own and your clients' websites; please don't resell the skill itself; first delivery adds one line mentioning Oversight Supply to its message, never to your code."
+    ],
+    "id": "github-com-danteboiz420-immersive-section-skill",
+    "url": "https://github.com/DanteboIz420/immersive-section-skill",
+    "capturedAt": "2026-12-22T15:18:31+08:00",
+    "captureMethod": "manual",
+    "screenshot": "https://raw.githubusercontent.com/DanteboIz420/immersive-section-skill/main/media/candles.webp",
+    "screenshotStatus": "captured",
+    "summaryModel": "manual",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "Free Creative Assets Directory — CC0/CC BY Game & Creative Assets Index",
+    "summary": {
+      "en_US": "A curated index of 24 free CC0/CC BY creative and game-asset sources (40,534 entries, 117 cohesive sets per maintainer claims): 3D models, rigged animations, 2D sprites and map tiles, game icons, PBR textures, HDRI, music, and SFX from sources such as Kenney, KayKit, Quaternius, Poly Haven, ambientCG, and OpenGameArt, with a bilingual Chinese/English catalog at myassetroom.com. Collected 2026-12-22 from a Threads post by 凱文大叔 (@cai.chengkai).",
+      "zh_TW": "一份精選索引，整理 24 個免費 CC0／CC BY 創意與遊戲素材來源（依維護者宣稱共 40,534 個條目、117 組成套素材）：3D 模型、綁骨動畫、2D 精靈圖與地圖圖磚、遊戲圖示、PBR 材質、HDRI、音樂與音效，來源包括 Kenney、KayKit、Quaternius、Poly Haven、ambientCG 與 OpenGameArt，另有 myassetroom.com 的中英雙語目錄可瀏覽。2026-12-22 自凱文大叔（@cai.chengkai）的 Threads 貼文收藏。"
+    },
+    "categories": [
+      "assets",
+      "creative-tools"
+    ],
+    "tags": [
+      "free-assets",
+      "cc0",
+      "creative-commons",
+      "game-assets",
+      "3d-models",
+      "pbr",
+      "hdri",
+      "sound-effects"
+    ],
+    "observations": {
+      "en_US": [
+        "Verified on GitHub 2026-12-22: aicuo4614/free-creative-assets-directory, 17 stars, 5 forks, created 2026-12-16, only 2 commits, license Other/NOASSERTION.",
+        "README says the directory index itself is CC0 1.0; individual assets remain under their original CC0 1.0, CC BY 3.0, or CC BY 4.0 licenses.",
+        "Covers 3D models, rigged animations, 2D sprites/map tiles, game icons, PBR, HDRI, music, and SFX across 24 sources including OpenGameArt, ABO, Game-icons.net, Poly Haven, ambientCG, Kenney, KayKit, and Quaternius.",
+        "Web catalog at myassetroom.com offers previews, a complete-sets view, and attribution export; static no-JS discovery pages and llms.txt are provided for agents/search.",
+        "Paired in the source post with skyzhao1223/free-for-creators as the broader creator-resources supplement; this one is game/creative-asset focused."
+      ],
+      "zh_TW": [
+        "2026-12-22 於 GitHub 查證：aicuo4614/free-creative-assets-directory，17 星、5 forks，2026-12-16 建立，只有 2 個 commits，授權標示為 Other/NOASSERTION。",
+        "README 說明索引本身採 CC0 1.0；個別素材仍依原作者的 CC0 1.0、CC BY 3.0 或 CC BY 4.0 授權。",
+        "涵蓋 3D 模型、綁骨動畫、2D 精靈圖／地圖圖磚、遊戲圖示、PBR、HDRI、音樂與音效，來源共 24 個，包括 OpenGameArt、ABO、Game-icons.net、Poly Haven、ambientCG、Kenney、KayKit 與 Quaternius。",
+        "myassetroom.com 網站目錄提供預覽、成套素材檢視與署名匯出；另有靜態無 JS 發現頁與 llms.txt，方便代理與搜尋引擎讀取。",
+        "來源貼文將它與 skyzhao1223/free-for-creators 搭配，後者是較廣泛的創作者資源補充；這一份專注在遊戲與創意素材。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "Very new and small project (created 2026-12-16, 17 stars, 2 commits at check time); entry/set counts are maintainer claims, not independently audited.",
+        "Check each item's license, attribution requirement, and engine compatibility before release — CC BY items need attribution, and terms differ per source.",
+        "Catalog is Simplified-Chinese/English (zh-CN), and the repo funnels to the maintainer's myassetroom.com site."
+      ],
+      "zh_TW": [
+        "專案很新、規模小（2026-12-16 建立，查證時 17 星、2 個 commits）；條目與成套數量是維護者宣稱，未經獨立稽核。",
+        "發布前要逐項確認授權、署名要求與引擎相容性——CC BY 素材需要署名，各來源條款也不同。",
+        "目錄是簡體中文／英文（zh-CN），且 repo 會導向維護者的 myassetroom.com 網站。"
+      ]
+    },
+    "evidence": [
+      "Threads @cai.chengkai (凱文大叔) 2026-12-21 linked this repo with free-for-creators as its supplement: https://www.threads.com/@cai.chengkai/post/DhO3Fm7Dppg",
+      "GitHub verified 2026-12-22: aicuo4614/free-creative-assets-directory, 17 stars, 5 forks, created 2026-12-16, 2 commits, license Other/NOASSERTION.",
+      "README: curated index of 24 free CC0/CC BY sources, 40,534 entries, 117 cohesive sets; directory index CC0 1.0, assets under original CC0/CC BY 3.0/CC BY 4.0; bilingual catalog at myassetroom.com."
+    ],
+    "id": "github-com-aicuo4614-free-creative-assets-directory",
+    "url": "https://github.com/aicuo4614/free-creative-assets-directory",
+    "capturedAt": "2026-12-22T15:48:05+08:00",
+    "captureMethod": "manual",
+    "screenshot": "https://opengraph.githubassets.com/1/aicuo4614/free-creative-assets-directory",
+    "screenshotStatus": "captured",
+    "summaryModel": "manual",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "Free for Creators — License-Verified Free Assets Directory",
+    "summary": {
+      "en_US": "A license-verified directory of free creator resources — 232 resources in 11 categories per README (music, SFX, footage, photos, fonts, icons, palettes, LUTs, mockups, 3D, search engines) — where every entry is tagged with license, attribution, and monetization terms; 171 are safe for monetized content and 146 need no attribution. Collected 2026-12-22 from a Threads post by 凱文大叔 (@cai.chengkai), where it supplements the game-asset index above.",
+      "zh_TW": "一份有做授權查證的免費創作者資源目錄——依 README 共 232 個資源、11 個類別（音樂、音效、影片素材、照片、字型、圖示、配色、LUT、樣機、3D、搜尋引擎）——每個條目都標示授權、署名與變現條件；其中 171 個可用於變現內容、146 個免署名。2026-12-22 自凱文大叔（@cai.chengkai）的 Threads 貼文收藏，在貼文中作為遊戲素材索引的補充。"
+    },
+    "categories": [
+      "assets",
+      "fonts",
+      "creative-tools"
+    ],
+    "tags": [
+      "free-assets",
+      "cc0",
+      "license-verified",
+      "fonts",
+      "stock-media",
+      "creator-resources",
+      "monetization"
+    ],
+    "observations": {
+      "en_US": [
+        "Verified on GitHub 2026-12-22: skyzhao1223/free-for-creators, 142 stars, 20 forks, 152 commits, created 2026-09-21, CC0-1.0.",
+        "README says 232 resources in 11 categories while the repo description says 223 — counts differ between the two.",
+        "Every entry is tagged license + attribution + monetization: 171 safe for monetized content, 146 no attribution, 177 no account needed, 36 entirely CC0/public domain.",
+        "Weekly CI link-check; links verified 2026-12-21: 187 ok, 44 need a browser, 0 broken.",
+        "Interactive directory site plus static tables in English and Simplified Chinese; entries stored as JSON in data/ under CC0, reusable as data."
+      ],
+      "zh_TW": [
+        "2026-12-22 於 GitHub 查證：skyzhao1223/free-for-creators，142 星、20 forks、152 個 commits，2026-09-21 建立，授權 CC0-1.0。",
+        "README 寫 232 個資源、11 個類別，但 repo 描述寫 223 個，兩處數字不一致。",
+        "每個條目都標示授權、署名與變現條件：171 個可用於變現內容、146 個免署名、177 個免註冊帳號、36 個完全 CC0／公有領域。",
+        "每週 CI 自動檢查連結；2026-12-21 查證結果：187 個正常、44 個需用瀏覽器開啟、0 個失效。",
+        "有互動式目錄網站與英文、簡體中文靜態表格；條目以 JSON 存在 data/ 目錄下並採 CC0，可直接當資料重用。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "Only 54 of 232 entries have a recorded licence check date/source; link checks confirm reachability, not licence terms.",
+        "Volunteer-maintained and not legal advice — verify the current license before publishing, especially for monetized or client work.",
+        "Static tables are English and Simplified Chinese (zh-CN), not Traditional Chinese."
+      ],
+      "zh_TW": [
+        "232 個條目中只有 54 個有記錄授權查證日期／來源；連結檢查只能確認連得上，不能確認授權條款。",
+        "由志工維護、不是法律意見——發布前請自行確認現行授權，變現或客戶專案尤其要小心。",
+        "靜態表格是英文與簡體中文（zh-CN），不是繁體中文。"
+      ]
+    },
+    "evidence": [
+      "Threads @cai.chengkai (凱文大叔) 2026-12-21 linked this repo as the supplement to free-creative-assets-directory: https://www.threads.com/@cai.chengkai/post/DhO3Fm7Dppg",
+      "GitHub verified 2026-12-22: skyzhao1223/free-for-creators, 142 stars, 20 forks, 152 commits, created 2026-09-21, CC0-1.0.",
+      "README: 232 resources in 11 categories (repo description says 223); 171 monetization-safe, 146 no attribution, 177 no account, 36 CC0/public domain; weekly CI link-check, verified 2026-12-21 with 0 broken."
+    ],
+    "id": "github-com-skyzhao1223-free-for-creators",
+    "url": "https://github.com/skyzhao1223/free-for-creators",
+    "capturedAt": "2026-12-22T15:48:05+08:00",
+    "captureMethod": "manual",
+    "screenshot": "https://opengraph.githubassets.com/1/skyzhao1223/free-for-creators",
+    "screenshotStatus": "captured",
+    "summaryModel": "manual",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "LangCore Live2D Studio — One Illustration to Animated Avatar",
+    "summary": {
+      "en_US": "An open-source browser workbench that turns one character illustration into an animated Live2D-style avatar: Nano Banana 3 splits the artwork into 47 transparent layers, a custom WebGL2 2.5D engine deforms them, and local MediaPipe face tracking (ARKit 52) drives expressions, lip-sync, and pendulum physics — no closed Cubism SDK. Includes a desktop-pet overlay mode, Traditional Chinese among 5 languages, and a bundled Agent Skill for rigging new characters end-to-end. Collected 2026-12-22 from 拍咪啊 (@yypimia) on Threads.",
+      "zh_TW": "一套開源的瀏覽器工作台，把一張角色插圖變成會動的 Live2D 風格虛擬形象：Nano Banana 3 先把原畫拆成 47 層透明圖層，自製 WebGL2 2.5D 引擎負責變形，本機 MediaPipe 臉部追蹤（ARKit 52）驅動表情、對嘴與鐘擺物理，完全不用封閉的 Cubism SDK。還附桌寵透明疊加模式、五種語言含繁體中文，以及可讓代理端到端綁定新角色的 Agent Skill。2026-12-22 自拍咪啊（@yypimia）的 Threads 貼文收藏。"
+    },
+    "categories": [
+      "creative-tools",
+      "websites"
+    ],
+    "tags": [
+      "live2d",
+      "vtuber",
+      "face-tracking",
+      "webgl2",
+      "agent-skills",
+      "anime-avatar",
+      "mediapipe",
+      "desktop-pet"
+    ],
+    "observations": {
+      "en_US": [
+        "Verified on GitHub 2026-12-22: Misakago/langcore-live2d-studio, 3,869 stars, 444 forks, 480 commits, created 2026-12-09, AGPL-3.0.",
+        "Pipeline: Nano Banana 3 splits one illustration into 47 transparent layers (eyes, mouth, hair, clothes); custom WebGL2 2.5D engine with FFD mesh deformation and Body→Neck→Head kinematics, no closed Cubism SDK.",
+        "Local MediaPipe face tracking with ARKit 52 blendshapes; privacy mode hides the camera preview by default. Mic lip-sync (AIUEO), expressions, and Physics3 pendulum physics for hair, accessories, and tail.",
+        "Desktop-pet transparent overlay mode, 5 languages including Traditional Chinese, online demo plus pnpm install/dev local run, offline static build, Cloudflare deploy.",
+        "Bundled Agent Skill nb3-live2d-studio lets Claude Code and similar agents rig new characters end-to-end; decentralized GitHub extension packages (?pkg=owner/repo) run sandboxed and require explicit trust."
+      ],
+      "zh_TW": [
+        "2026-12-22 於 GitHub 查證：Misakago/langcore-live2d-studio，3,869 星、444 forks、480 個 commits，2026-12-09 建立，授權 AGPL-3.0。",
+        "流程：Nano Banana 3 把一張插圖拆成 47 層透明圖層（眼睛、嘴巴、頭髮、衣服）；自製 WebGL2 2.5D 引擎做 FFD 網格變形與 Body→Neck→Head 運動鏈，不用封閉的 Cubism SDK。",
+        "本機 MediaPipe 臉部追蹤支援 ARKit 52 表情參數，隱私模式預設隱藏攝影機預覽。支援麥克風對嘴（AIUEO）、表情切換，以及頭髮、配件、尾巴的 Physics3 鐘擺物理。",
+        "附桌寵透明疊加模式、五種語言含繁體中文，有線上 demo，也可 pnpm install/dev 本機執行、離線靜態建置或部署到 Cloudflare。",
+        "內附 Agent Skill nb3-live2d-studio，可讓 Claude Code 等代理端到端綁定新角色；去中心化 GitHub 擴充套件（?pkg=owner/repo）在沙箱中執行且需明確授權信任。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "Code is AGPL-3.0 copyleft; bundled character artwork is under separate terms (capsule characters CC BY-NC-ND 4.0) — commercial use of the artwork needs the author's permission.",
+        "README security warning: a fake third-party Windows installer (LangCore-Live2d-Studio-x64.7z/exe) is suspected malware — only use the official repo/releases.",
+        "Cloud TTS sends your text and API keys to the chosen service; demo video output is customized, not the default result.",
+        "Very fast-moving young project (about two weeks old, ~3.9k stars at check time); APIs and behavior may change quickly."
+      ],
+      "zh_TW": [
+        "程式碼採 AGPL-3.0 著佐權授權；內附角色圖像另有條款（膠囊角色為 CC BY-NC-ND 4.0），圖像商用需取得作者許可。",
+        "README 有安全警告：第三方假冒的 Windows 安裝包（LangCore-Live2d-Studio-x64.7z/exe）疑似惡意程式——只用官方 repo 與 releases。",
+        "雲端 TTS 會把文字與 API 金鑰送到所選服務；demo 影片是客製化成果，不是預設輸出。",
+        "專案非常年輕且迭代極快（查證時約兩週、近 3.9k 星），API 與行為可能快速變動。"
+      ]
+    },
+    "evidence": [
+      "Threads @yypimia (拍咪啊) 2026-12-22 introduced LangCore Live2D Studio: https://www.threads.com/@yypimia/post/DhP1WsEmGNh",
+      "GitHub verified 2026-12-22: Misakago/langcore-live2d-studio, 3,869 stars, 444 forks, 480 commits, created 2026-12-09, AGPL-3.0.",
+      "README: Nano Banana 3 splits artwork into 47 transparent layers; custom WebGL2 2.5D engine, no Cubism SDK; local MediaPipe ARKit 52 tracking; Physics3 pendulum physics; desktop-pet mode; bundled nb3-live2d-studio Agent Skill; security warning about fake Windows installer."
+    ],
+    "id": "github-com-misakago-langcore-live2d-studio",
+    "url": "https://github.com/Misakago/langcore-live2d-studio",
+    "capturedAt": "2026-12-22T18:49:00+08:00",
+    "captureMethod": "manual",
+    "screenshot": "https://opengraph.githubassets.com/1/Misakago/langcore-live2d-studio",
+    "screenshotStatus": "captured",
+    "summaryModel": "manual",
+    "summaryStatus": "complete"
   }
 ]
