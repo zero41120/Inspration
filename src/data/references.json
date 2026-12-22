@@ -2156,5 +2156,183 @@
     "screenshotStatus": "captured",
     "summaryModel": "claude-sonnet-5-5",
     "summaryStatus": "complete"
+  },
+  {
+    "name": "GSC Alchemist — SEO / GEO Agent Skill",
+    "summary": {
+      "en_US": "An open-source Agent Skill that turns Google Search Console data into an SEO/GEO workflow: it finds high-impression, low-CTR 'Golden Pages', checks indexing and keyword cannibalization, drafts title/meta and AI-citation improvements, then measures results over 28 days with query-locked cohorts. Found via Threads 海巡 on 2026-12-22; the author reported weekly clicks +104% and impressions +293% over 14 weeks on a product site.",
+      "zh_TW": "開源 Agent Skill，將 Google Search Console 資料轉成 SEO/GEO 工作流：找出高曝光、低點擊率的「黃金頁面」，檢查索引與關鍵字互搶，草擬標題/Meta 與 AI 引用優化，再以 28 天查詢鎖定群組量測成效。2026-12-22 於 Threads 海巡發現；作者自述某產品網站 14 週內單週點擊 +104%、曝光 +293%。"
+    },
+    "categories": [
+      "creative-tools",
+      "websites"
+    ],
+    "tags": [
+      "seo",
+      "geo",
+      "google-search-console",
+      "ai-agent-skills",
+      "github-repository",
+      "ctr-optimization",
+      "open-source"
+    ],
+    "observations": {
+      "en_US": [
+        "Verified on GitHub 2026-12-22: BeGoodTool/gsc-alchemist, MIT, created 2026-12-02, 17 stars at check time.",
+        "Installs with npx skills add BeGoodTool/gsc-alchemist; Search Console MCP is the core integration, fetch/browser MCPs are optional enhancers.",
+        "Includes a zero-dependency calculator for brand-query exclusion, benchmark CTR curves, and CJK/Latin weighted title/meta width.",
+        "Read-only by default: no code edits or deploys without explicit approval."
+      ],
+      "zh_TW": [
+        "2026-12-22 於 GitHub 查證：BeGoodTool/gsc-alchemist，MIT 授權，2026-12-02 建立，查證時 17 星。",
+        "以 npx skills add BeGoodTool/gsc-alchemist 安裝；Search Console MCP 為核心整合，fetch/瀏覽器 MCP 為選配增強。",
+        "內含零依賴計算腳本，處理品牌詞排除、基準 CTR 曲線與中英文加權標題/Meta 寬度。",
+        "預設唯讀：未經明確同意不改程式、不部署。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "The +104% clicks / +293% impressions figures are the author's own report from Threads, not independently verified.",
+        "Requires authorized Google Search Console access to the target property; without it, opportunity-page diagnosis is unavailable.",
+        "Young project (created Dec 2026) with a small star count at verification time."
+      ],
+      "zh_TW": [
+        "點擊 +104%、曝光 +293% 為作者在 Threads 的自述數據，未經獨立驗證。",
+        "需要目標網站的 Google Search Console 授權；沒有授權就無法做機會頁面診斷。",
+        "專案很新（2026 年 12 月建立），查證時星數不高。"
+      ]
+    },
+    "evidence": [
+      "Turn buried GSC impressions into traffic gold.",
+      "Threads @begoodtool 2026-12-02: 14-week test, weekly clicks 2,966 to 6,036 (+104%), impressions 141k to 555k (+293%), author-reported.",
+      "GitHub search 2026-12-22: BeGoodTool/gsc-alchemist, MIT, topics include seo, google-search-console, agent-skills."
+    ],
+    "id": "github-com-begoodtool-gsc-alchemist",
+    "url": "https://github.com/BeGoodTool/gsc-alchemist",
+    "capturedAt": "2026-12-22T14:55:00+08:00",
+    "captureMethod": "manual",
+    "screenshot": "https://raw.githubusercontent.com/BeGoodTool/gsc-alchemist/assets/cover.jpg",
+    "screenshotStatus": "captured",
+    "summaryModel": "manual",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "Claude SEO — Universal SEO Skill for Claude Code",
+    "summary": {
+      "en_US": "A free, MIT-licensed SEO audit plugin for Claude Code with 30 sub-skills and 20 specialist agents covering technical SEO, Core Web Vitals, E-E-A-T, Schema.org, AI search (GEO/AEO), local and e-commerce SEO, backlinks, and PDF/HTML/Excel reporting. Found via Threads 海巡 on 2026-12-22.",
+      "zh_TW": "免費、MIT 授權的 Claude Code SEO 稽核外掛，含 30 個子技能與 20 個專門代理，涵蓋技術 SEO、Core Web Vitals、E-E-A-T、Schema.org、AI 搜尋（GEO/AEO）、在地與電商 SEO、外鏈，以及 PDF/HTML/Excel 報告。2026-12-22 於 Threads 海巡發現。"
+    },
+    "categories": [
+      "creative-tools",
+      "websites"
+    ],
+    "tags": [
+      "seo",
+      "geo",
+      "aeo",
+      "claude-code",
+      "ai-agent-skills",
+      "github-repository",
+      "open-source",
+      "technical-seo"
+    ],
+    "observations": {
+      "en_US": [
+        "Verified on GitHub 2026-12-22: AgriciDaniel/claude-seo, 36,523 stars, 4,779 forks, created 2026-02-07, updated same day as check.",
+        "README states 30 sub-skills and 20 specialist agents (the June Threads post said 25/18; the project has grown since).",
+        "A full audit runs in a claimed 10-15 minutes with up to 18 agents in parallel, producing a prioritized action plan.",
+        "Optional extensions connect paid/live data sources such as DataForSEO; core works without API keys, free Google APIs optional."
+      ],
+      "zh_TW": [
+        "2026-12-22 於 GitHub 查證：AgriciDaniel/claude-seo，36,523 星、4,779 forks，2026-02-07 建立，查證當日仍有更新。",
+        "README 載明 30 個子技能與 20 個專門代理（6 月 Threads 貼文寫 25/18，專案其後已擴充）。",
+        "完整稽核宣稱 10-15 分鐘完成，最多 18 個代理平行作業，產出依優先序排列的行動計畫。",
+        "選配擴充可連接 DataForSEO 等付費/即時資料；核心功能不需 API 金鑰，免費 Google API 為選配。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "Requires Claude Code 1.0.33+, Python 3.11-3.14, and Node.js; a full audit consumes more of a Claude plan than a single-page check.",
+        "Pages audited are sent to Claude (Anthropic) as with any Claude Code work; reports stay as local files.",
+        "Performance and results claims in the README are the project's own."
+      ],
+      "zh_TW": [
+        "需要 Claude Code 1.0.33+、Python 3.11-3.14 與 Node.js；完整稽核比單頁檢查更耗 Claude 方案用量。",
+        "被稽核的頁面會送至 Claude（Anthropic），與一般 Claude Code 工作相同；報告則存為本機檔案。",
+        "README 中的成效與數據宣稱為專案方自述。"
+      ]
+    },
+    "evidence": [
+      "Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO.",
+      "GitHub search 2026-12-22: AgriciDaniel/claude-seo, 36,523 stars, MIT.",
+      "Threads @theultronai 2026-06-26 listed Claude SEO among 10 Claude Code skills that do the job of an entire agency."
+    ],
+    "id": "github-com-agricidaniel-claude-seo",
+    "url": "https://github.com/AgriciDaniel/claude-seo",
+    "capturedAt": "2026-12-22T14:55:00+08:00",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "https://raw.githubusercontent.com/AgriciDaniel/claude-seo/main/assets/readme/v3/hero.svg",
+    "screenshotStatus": "captured",
+    "summaryModel": "manual",
+    "summaryStatus": "complete"
+  },
+  {
+    "name": "OpenSEO — Open-Source Semrush / Ahrefs Alternative",
+    "summary": {
+      "en_US": "A self-hostable, MIT-licensed SEO platform positioned as an open-source alternative to Semrush and Ahrefs: keyword research, rank tracking, backlinks, competitor insights, site audits, and AI visibility, with an MCP server so AI agents can use the data directly. Found via Threads 海巡 on 2026-12-22.",
+      "zh_TW": "可自架、MIT 授權的 SEO 平台，定位為 Semrush 與 Ahrefs 的開源替代方案：關鍵字研究、排名追蹤、外鏈、競品洞察、站點稽核與 AI 能見度，並提供 MCP 伺服器讓 AI 代理直接使用資料。2026-12-22 於 Threads 海巡發現。"
+    },
+    "categories": [
+      "creative-tools",
+      "websites"
+    ],
+    "tags": [
+      "seo",
+      "open-source",
+      "self-hosted",
+      "keyword-research",
+      "rank-tracking",
+      "backlinks",
+      "site-audit",
+      "mcp",
+      "github-repository"
+    ],
+    "observations": {
+      "en_US": [
+        "Verified on GitHub 2026-12-22: every-app/open-seo, 31,139 stars, 4,584 forks, TypeScript, created 2026-02-27, updated same day as check. Note the hyphen: open-seo, not openseo.",
+        "Self-host via Docker or Cloudflare (EveryApp installer recommended by maintainers); hosted version at openseo.so listed at $10/month.",
+        "Exposes an MCP server for agents such as Claude Code to query SEO data directly."
+      ],
+      "zh_TW": [
+        "2026-12-22 於 GitHub 查證：every-app/open-seo，31,139 星、4,584 forks，TypeScript，2026-02-27 建立，查證當日仍有更新。注意連字號：open-seo，不是 openseo。",
+        "可透過 Docker 或 Cloudflare 自架（維護者推薦 EveryApp 安裝器）；openseo.so 託管版標示每月 10 美元。",
+        "提供 MCP 伺服器，讓 Claude Code 等代理直接查詢 SEO 資料。"
+      ]
+    },
+    "caveats": {
+      "en_US": [
+        "Self-hosting the app does not self-host the data: a DataForSEO API key is required and paid per request.",
+        "Young project (created Feb 2026, still 0.1.x releases in late 2026) with 116 open issues at verification time.",
+        "The Threads post cited 21,507 stars in September 2026; the count had risen to 31,139 by verification."
+      ],
+      "zh_TW": [
+        "自架的是應用程式，不是資料：仍需 DataForSEO API 金鑰並按請求付費。",
+        "專案很新（2026 年 2 月建立，2026 年底仍為 0.1.x 版），查證時有 116 個未關閉 issues。",
+        "Threads 貼文於 2026 年 9 月引用 21,507 星；查證時已成長至 31,139 星。"
+      ]
+    },
+    "evidence": [
+      "Open source alternative to Semrush and Ahrefs",
+      "GitHub search 2026-12-22: every-app/open-seo, 31,139 stars, MIT, topics include keyword-research, backlink-analysis, mcp, site-audit.",
+      "Threads @krumjahn 2026-09-30: Semrush-level SEO as a self-hostable open-source tool called OpenSEO."
+    ],
+    "id": "github-com-every-app-open-seo",
+    "url": "https://github.com/every-app/open-seo",
+    "capturedAt": "2026-12-22T14:55:00+08:00",
+    "captureMethod": "chrome-rendered",
+    "screenshot": "https://raw.githubusercontent.com/every-app/open-seo/main/docs/images/openseo-keyword-research.png",
+    "screenshotStatus": "captured",
+    "summaryModel": "manual",
+    "summaryStatus": "complete"
   }
 ]
